@@ -718,5 +718,485 @@
     },
     "correct": "b",
     "id": "port4_60"
+  },
+  {
+    "question": "Leia: “Antes de sair para a escola, Tiago conferiu a mochila e percebeu que o caderno de matemática estava sobre a mesa.” O que Tiago provavelmente fez em seguida?",
+    "options": {
+      "a": "Deixou a mochila em casa",
+      "b": "Guardou o caderno na mochila",
+      "c": "Rasgou as folhas do caderno",
+      "d": "Foi dormir novamente",
+      "e": "Esqueceu que tinha aula"
+    },
+    "correct": "b",
+    "id": "port4_61"
+  },
+  {
+    "question": "Leia: “Mesmo com o céu nublado desde cedo, a feira livre ficou cheia de moradores.” O que podemos concluir sobre os moradores?",
+    "options": {
+      "a": "Não saíram de casa por medo da chuva",
+      "b": "Foram à feira apesar da possibilidade de chuva",
+      "c": "Fecharam todas as barracas da feira",
+      "d": "Só frequentam a feira à noite",
+      "e": "Não gostam de frutas e verduras"
+    },
+    "correct": "b",
+    "id": "port4_62"
+  },
+  {
+    "question": "Leia o cartaz: “Doe livros usados e ajude a montar a nova sala de leitura do bairro.” Qual é a finalidade principal desse texto?",
+    "options": {
+      "a": "Vender livros novos",
+      "b": "Incentivar a doação de livros",
+      "c": "Contar uma história de aventura",
+      "d": "Ensinar a encadernar cadernos",
+      "e": "Anunciar o fechamento da biblioteca"
+    },
+    "correct": "b",
+    "id": "port4_63"
+  },
+  {
+    "question": "Leia: “Carla ensaiou a música durante todo o mês. No dia da apresentação, tocou sem errar nenhuma nota.” O bom resultado de Carla ocorreu principalmente porque:",
+    "options": {
+      "a": "Ela nunca havia visto o instrumento",
+      "b": "Ela se dedicou aos ensaios antes da apresentação",
+      "c": "A apresentação foi cancelada",
+      "d": "Outra pessoa tocou em seu lugar",
+      "e": "A música tinha apenas uma nota"
+    },
+    "correct": "b",
+    "id": "port4_64"
+  },
+  {
+    "question": "Quando uma história é contada por alguém que observa os fatos sem participar deles, usando formas como “ele”, “ela” e “eles”, o narrador está em:",
+    "options": {
+      "a": "Primeira pessoa",
+      "b": "Segunda pessoa",
+      "c": "Terceira pessoa",
+      "d": "Modo imperativo",
+      "e": "Tempo presente"
+    },
+    "correct": "c",
+    "id": "port4_65"
+  },
+  {
+    "question": "Leia: “O gato subiu no muro, observou o quintal silencioso e saltou suavemente para o jardim.” Em que ordem acontecem as ações do gato?",
+    "options": {
+      "a": "Saltou para o jardim, subiu no muro e observou o quintal",
+      "b": "Observou o quintal, saltou e depois subiu no muro",
+      "c": "Subiu no muro, observou o quintal e saltou para o jardim",
+      "d": "Dormiu no jardim antes de subir no muro",
+      "e": "Saiu do quintal sem subir no muro"
+    },
+    "correct": "c",
+    "id": "port4_66"
+  },
+  {
+    "question": "Leia: “A ponte antiga foi reformada; agora, pedestres e ciclistas atravessam o rio com segurança.” Qual foi a consequência da reforma da ponte?",
+    "options": {
+      "a": "A travessia ficou mais segura para pedestres e ciclistas",
+      "b": "O rio deixou de existir",
+      "c": "A ponte foi interditada definitivamente",
+      "d": "Apenas carros podem passar pelo local",
+      "e": "Os moradores abandonaram o bairro"
+    },
+    "correct": "a",
+    "id": "port4_67"
+  },
+  {
+    "question": "Leia: “Henrique olhou para o relógio da estação e apertou o passo em direção à plataforma.” Essa atitude sugere que Henrique:",
+    "options": {
+      "a": "Estava com medo de perder o trem",
+      "b": "Queria voltar para casa a pé",
+      "c": "Não tinha compromisso algum",
+      "d": "Estava esperando a estação fechar",
+      "e": "Havia acabado de chegar de viagem"
+    },
+    "correct": "a",
+    "id": "port4_68"
+  },
+  {
+    "question": "Leia: “As plantas da varanda estavam murchas, mas voltaram a ficar viçosas depois que Helena passou a regá-las diariamente.” O que recuperou as plantas?",
+    "options": {
+      "a": "O cuidado diário com a rega",
+      "b": "A falta de luz solar",
+      "c": "O vento forte da noite",
+      "d": "A troca de vaso sem água",
+      "e": "O abandono da varanda"
+    },
+    "correct": "a",
+    "id": "port4_69"
+  },
+  {
+    "question": "Em um parágrafo informativo, as frases secundárias servem principalmente para:",
+    "options": {
+      "a": "Mudar completamente o assunto do texto",
+      "b": "Explicar, exemplificar ou detalhar a ideia principal",
+      "c": "Substituir o título da obra",
+      "d": "Impedir a compreensão do leitor",
+      "e": "Listar palavras sem relação com o tema"
+    },
+    "correct": "b",
+    "id": "port4_70"
+  },
+  {
+    "question": "Qual conjunção expressa ideia de conclusão?",
+    "options": {
+      "a": "Embora",
+      "b": "Portanto",
+      "c": "Mas",
+      "d": "Ou",
+      "e": "Caso"
+    },
+    "correct": "b",
+    "id": "port4_71"
+  },
+  {
+    "question": "Complete: “Não saímos de casa _____ começou a trovejar.” Qual conjunção indica a causa?",
+    "options": {
+      "a": "porque",
+      "b": "mas",
+      "c": "ou",
+      "d": "portanto",
+      "e": "porém"
+    },
+    "correct": "a",
+    "id": "port4_72"
+  },
+  {
+    "question": "Em “Bia comprou cadernos e lápis novos”, a conjunção “e” estabelece relação de:",
+    "options": {
+      "a": "Oposição",
+      "b": "Adição",
+      "c": "Alternância",
+      "d": "Conclusão",
+      "e": "Condição"
+    },
+    "correct": "b",
+    "id": "port4_73"
+  },
+  {
+    "question": "Complete: “O time jogou muito bem, _____ não conseguiu marcar o gol da vitória.” Qual conjunção indica oposição?",
+    "options": {
+      "a": "e",
+      "b": "porque",
+      "c": "porém",
+      "d": "logo",
+      "e": "ou"
+    },
+    "correct": "c",
+    "id": "port4_74"
+  },
+  {
+    "question": "Em “Você prefere ler um livro ou assistir a um filme?”, a conjunção “ou” indica:",
+    "options": {
+      "a": "Explicação",
+      "b": "Alternância ou escolha",
+      "c": "Conclusão",
+      "d": "Causa",
+      "e": "Tempo"
+    },
+    "correct": "b",
+    "id": "port4_75"
+  },
+  {
+    "question": "Leia: “Choveu bastante à noite, logo as ruas amanheceram molhadas.” A conjunção “logo” expressa:",
+    "options": {
+      "a": "Conclusão",
+      "b": "Oposição",
+      "c": "Alternância",
+      "d": "Dúvida",
+      "e": "Condição"
+    },
+    "correct": "a",
+    "id": "port4_76"
+  },
+  {
+    "question": "Qual conjunção introduz uma ideia de condição na frase: “_____ faça sol amanhã, iremos ao clube.”?",
+    "options": {
+      "a": "Caso",
+      "b": "Mas",
+      "c": "Portanto",
+      "d": "E",
+      "e": "Porque"
+    },
+    "correct": "a",
+    "id": "port4_77"
+  },
+  {
+    "question": "Em “Leve o guarda-chuva, pois o tempo está fechado”, a palavra “pois” tem valor de:",
+    "options": {
+      "a": "Oposição",
+      "b": "Explicação",
+      "c": "Alternância",
+      "d": "Adição",
+      "e": "Finalidade"
+    },
+    "correct": "b",
+    "id": "port4_78"
+  },
+  {
+    "question": "Leia: “Ele acordou atrasado, contudo chegou antes do início da reunião.” A conjunção “contudo” pode ser substituída, sem alterar o sentido, por:",
+    "options": {
+      "a": "Portanto",
+      "b": "Todavia",
+      "c": "Porque",
+      "d": "Ou",
+      "e": "Logo"
+    },
+    "correct": "b",
+    "id": "port4_79"
+  },
+  {
+    "question": "Em “Quando o professor chegou, todos se sentaram”, a palavra “quando” expressa ideia de:",
+    "options": {
+      "a": "Tempo",
+      "b": "Oposição",
+      "c": "Alternância",
+      "d": "Conclusão",
+      "e": "Escolha"
+    },
+    "correct": "a",
+    "id": "port4_80"
+  },
+  {
+    "question": "Na frase “Ontem ventou muito na cidade”, o verbo “ventou” indica:",
+    "options": {
+      "a": "Uma ação no futuro",
+      "b": "Um fenômeno da natureza no passado",
+      "c": "Um estado permanente no presente",
+      "d": "Uma ordem",
+      "e": "Uma dúvida no subjuntivo"
+    },
+    "correct": "b",
+    "id": "port4_81"
+  },
+  {
+    "question": "Complete: “Na semana passada, nós _____ um museu histórico.”",
+    "options": {
+      "a": "visitamos",
+      "b": "visitaremos",
+      "c": "visitando",
+      "d": "visitar",
+      "e": "visitemos"
+    },
+    "correct": "a",
+    "id": "port4_82"
+  },
+  {
+    "question": "Qual frase apresenta um verbo no futuro?",
+    "options": {
+      "a": "Mariana escreve poemas.",
+      "b": "Nós plantamos árvores ontem.",
+      "c": "Eles viajarão no próximo feriado.",
+      "d": "O gato dormia no sofá.",
+      "e": "Eu li a revista cedo."
+    },
+    "correct": "c",
+    "id": "port4_83"
+  },
+  {
+    "question": "Em “Antigamente, as cartas demoravam semanas para chegar”, o verbo “demoravam” está no:",
+    "options": {
+      "a": "Presente",
+      "b": "Pretérito (passado)",
+      "c": "Futuro",
+      "d": "Imperativo",
+      "e": "Infinitivo"
+    },
+    "correct": "b",
+    "id": "port4_84"
+  },
+  {
+    "question": "Complete: “Agora mesmo, os atletas _____ na pista.”",
+    "options": {
+      "a": "correram",
+      "b": "correm",
+      "c": "correrão",
+      "d": "correriam",
+      "e": "correr"
+    },
+    "correct": "b",
+    "id": "port4_85"
+  },
+  {
+    "question": "Na frase “A menina parecia feliz com a surpresa”, o verbo “parecia” indica principalmente:",
+    "options": {
+      "a": "Um estado",
+      "b": "Um fenômeno da natureza",
+      "c": "Uma ação futura",
+      "d": "Uma ordem",
+      "e": "Uma conjunção"
+    },
+    "correct": "a",
+    "id": "port4_86"
+  },
+  {
+    "question": "Qual sequência apresenta o verbo “estudar” respectivamente no passado, no presente e no futuro?",
+    "options": {
+      "a": "estudo – estudei – estudarei",
+      "b": "estudei – estudo – estudarei",
+      "c": "estudarei – estudo – estudei",
+      "d": "estudar – estudando – estudado",
+      "e": "estudei – estudarei – estudo"
+    },
+    "correct": "b",
+    "id": "port4_87"
+  },
+  {
+    "question": "Complete: “Daqui a dois dias, ela _____ o resultado do concurso.”",
+    "options": {
+      "a": "recebeu",
+      "b": "recebia",
+      "c": "receberá",
+      "d": "recebendo",
+      "e": "receber"
+    },
+    "correct": "c",
+    "id": "port4_88"
+  },
+  {
+    "question": "Assinale a alternativa em que o verbo concorda corretamente com o sujeito.",
+    "options": {
+      "a": "Os alunos entregou a prova.",
+      "b": "A professora corrigiu os cadernos.",
+      "c": "Nós voltou cedo da viagem.",
+      "d": "As crianças brincou na praça.",
+      "e": "Eu escrevemos uma carta."
+    },
+    "correct": "b",
+    "id": "port4_89"
+  },
+  {
+    "question": "Em “Todos os sábados, Júlia toca violão”, o tempo verbal empregado indica:",
+    "options": {
+      "a": "Uma ação habitual no presente",
+      "b": "Uma ação concluída no passado",
+      "c": "Uma hipótese no futuro",
+      "d": "Uma ordem direta",
+      "e": "Um desejo no subjuntivo"
+    },
+    "correct": "a",
+    "id": "port4_90"
+  },
+  {
+    "question": "Qual frase apresenta um verbo no modo subjuntivo?",
+    "options": {
+      "a": "Ele terminou o trabalho ontem.",
+      "b": "Talvez chova mais tarde.",
+      "c": "Nós caminhamos todas as manhãs.",
+      "d": "Vocês viajarão amanhã.",
+      "e": "Abra a janela agora."
+    },
+    "correct": "b",
+    "id": "port4_91"
+  },
+  {
+    "question": "Complete: “Espero que vocês _____ uma ótima viagem.”",
+    "options": {
+      "a": "têm",
+      "b": "tiveram",
+      "c": "tenham",
+      "d": "terão",
+      "e": "ter"
+    },
+    "correct": "c",
+    "id": "port4_92"
+  },
+  {
+    "question": "Em “Se eu soubesse a resposta, diria imediatamente”, a forma verbal “soubesse” está no:",
+    "options": {
+      "a": "Modo indicativo",
+      "b": "Modo subjuntivo",
+      "c": "Modo imperativo",
+      "d": "Infinitivo",
+      "e": "Particípio"
+    },
+    "correct": "b",
+    "id": "port4_93"
+  },
+  {
+    "question": "Complete: “Quando você _____ o livro, devolva-o à biblioteca.”",
+    "options": {
+      "a": "terminou",
+      "b": "termina",
+      "c": "terminar",
+      "d": "terminava",
+      "e": "terminando"
+    },
+    "correct": "c",
+    "id": "port4_94"
+  },
+  {
+    "question": "Na frase “Tomara que dê tudo certo na apresentação”, o verbo “dê” expressa:",
+    "options": {
+      "a": "Um desejo",
+      "b": "Uma certeza do passado",
+      "c": "Uma ordem",
+      "d": "Uma ação habitual",
+      "e": "Um fato já encerrado"
+    },
+    "correct": "a",
+    "id": "port4_95"
+  },
+  {
+    "question": "Complete: “É importante que todos _____ as regras do jogo.”",
+    "options": {
+      "a": "respeitam",
+      "b": "respeitaram",
+      "c": "respeitem",
+      "d": "respeitarão",
+      "e": "respeitando"
+    },
+    "correct": "c",
+    "id": "port4_96"
+  },
+  {
+    "question": "Qual alternativa completa corretamente: “Se nós _____ mais atenção, evitaríamos o erro.”?",
+    "options": {
+      "a": "prestamos",
+      "b": "prestaremos",
+      "c": "prestássemos",
+      "d": "prestar",
+      "e": "prestando"
+    },
+    "correct": "c",
+    "id": "port4_97"
+  },
+  {
+    "question": "Em “Embora esteja frio, vamos caminhar no parque”, o verbo “esteja” está no modo subjuntivo porque:",
+    "options": {
+      "a": "Aparece após a conjunção concessiva “embora”",
+      "b": "Indica uma ordem ao ouvinte",
+      "c": "Mostra uma ação ocorrida ontem",
+      "d": "Expressa uma certeza absoluta no futuro",
+      "e": "Substitui um substantivo"
+    },
+    "correct": "a",
+    "id": "port4_98"
+  },
+  {
+    "question": "Complete: “Assim que eles _____ em casa, avisarão por mensagem.”",
+    "options": {
+      "a": "chegaram",
+      "b": "chegam",
+      "c": "chegarem",
+      "d": "chegavam",
+      "e": "chegando"
+    },
+    "correct": "c",
+    "id": "port4_99"
+  },
+  {
+    "question": "Qual frase expressa uma condição ou hipótese no modo subjuntivo?",
+    "options": {
+      "a": "O trem chegou no horário.",
+      "b": "Nós estudamos para a prova.",
+      "c": "Se ele chegasse cedo, jantaríamos juntos.",
+      "d": "Amanhã comprarei o ingresso.",
+      "e": "Feche a porta, por favor."
+    },
+    "correct": "c",
+    "id": "port4_100"
   }
 ]

@@ -8,8 +8,7 @@ const themes = [
   { name: 'Língua Portuguesa', file: 'projeto2/portugues.json' },
   { name: 'Matemática', file: 'projeto2/matematica.json' },
   { name: 'Inglês', file: 'projeto2/ingles.json' },
-  { name: 'Transpetro - Banco de Dados', file: 'projeto2/transpetro_banco_de_dados.json' },
-  { name: 'Transpetro - Arquitetura Web', file: 'projeto2/transpetro_arquitetura_web.json' }
+  { name: 'Lingua Portuguesa - 4ª unidade', file: 'projeto2/lingua_portuguesa_4_unidade.json' }
 ];
 
 const QUESTOES_POR_TENTATIVA = 10; // tamanho alvo de cada avaliação

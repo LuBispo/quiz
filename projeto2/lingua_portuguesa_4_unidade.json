@@ -1,0 +1,722 @@
+[
+  {
+    "question": "Leia: “Quando o céu escureceu, Marina recolheu as roupas do varal.” O que essa atitude indica? ",
+    "options": {
+      "a": "Marina queria lavar as roupas novamente",
+      "b": "Marina percebeu que poderia chover",
+      "c": "Marina estava indo viajar",
+      "d": "Marina queria molhar as roupas",
+      "e": "Marina não gostava de sol"
+    },
+    "correct": "b",
+    "id": "port4_01"
+  },
+  {
+    "question": "Leia: “O cachorro latiu durante a noite, mas ninguém acordou.” O que podemos concluir?",
+    "options": {
+      "a": "O cachorro estava dormindo",
+      "b": "Todas as pessoas ouviram o latido",
+      "c": "O latido não foi suficiente para acordar as pessoas",
+      "d": "O cachorro estava na escola",
+      "e": "A noite terminou naquele momento"
+    },
+    "correct": "c",
+    "id": "port4_02"
+  },
+  {
+    "question": "Em um texto, a ideia principal é:",
+    "options": {
+      "a": "Um detalhe sem importância",
+      "b": "O assunto mais importante desenvolvido",
+      "c": "A última palavra do texto",
+      "d": "O nome de todos os personagens",
+      "e": "Sempre uma pergunta"
+    },
+    "correct": "b",
+    "id": "port4_03"
+  },
+  {
+    "question": "Quando o narrador conta uma história usando “eu”, como em “Eu caminhei até a praça”, a narrativa está em:",
+    "options": {
+      "a": "Primeira pessoa",
+      "b": "Segunda pessoa",
+      "c": "Terceira pessoa",
+      "d": "Tempo futuro",
+      "e": "Modo subjuntivo"
+    },
+    "correct": "a",
+    "id": "port4_04"
+  },
+  {
+    "question": "Leia: “Apesar do cansaço, Pedro terminou a tarefa.” A expressão “apesar do cansaço” mostra:",
+    "options": {
+      "a": "A causa de Pedro ter começado a tarefa",
+      "b": "Uma dificuldade que não impediu Pedro de terminar",
+      "c": "Que Pedro não fez a tarefa",
+      "d": "Que Pedro estava descansado",
+      "e": "Uma ordem dada a Pedro"
+    },
+    "correct": "b",
+    "id": "port4_05"
+  },
+  {
+    "question": "Leia o bilhete: “Lia, fui à padaria. Volto antes do almoço. Beijos, mãe.” Qual é a finalidade desse texto?",
+    "options": {
+      "a": "Ensinar uma receita",
+      "b": "Contar uma lenda",
+      "c": "Deixar um recado",
+      "d": "Anunciar um produto",
+      "e": "Dar uma notícia sobre o tempo"
+    },
+    "correct": "c",
+    "id": "port4_06"
+  },
+  {
+    "question": "Leia: “Rafa abriu o guarda-chuva assim que saiu de casa. As gotas já molhavam a calçada.” Como estava o tempo?",
+    "options": {
+      "a": "Nevando",
+      "b": "Chovendo",
+      "c": "Muito quente",
+      "d": "Sem nuvens",
+      "e": "Ventando sem chuva"
+    },
+    "correct": "b",
+    "id": "port4_07"
+  },
+  {
+    "question": "Leia: “A biblioteca estava silenciosa. Alguns alunos pesquisavam, enquanto outros liam histórias.” Onde provavelmente acontece a cena?",
+    "options": {
+      "a": "Em um estádio",
+      "b": "Em uma biblioteca",
+      "c": "Em uma praia",
+      "d": "Em uma oficina mecânica",
+      "e": "Em um supermercado"
+    },
+    "correct": "b",
+    "id": "port4_08"
+  },
+  {
+    "question": "Leia: “O caminho era longo, mas a paisagem tornava a caminhada agradável.” Qual palavra indica uma oposição de ideias?",
+    "options": {
+      "a": "Caminho",
+      "b": "Longo",
+      "c": "Mas",
+      "d": "Paisagem",
+      "e": "Agradável"
+    },
+    "correct": "c",
+    "id": "port4_09"
+  },
+  {
+    "question": "Leia: “Joana estudou durante a semana. No sábado, fez a prova com tranquilidade.” O que provavelmente ajudou Joana?",
+    "options": {
+      "a": "Ela não compareceu à prova",
+      "b": "Ela se preparou estudando",
+      "c": "Ela esqueceu o conteúdo",
+      "d": "Ela fez a prova antes de estudar",
+      "e": "Ela não precisava responder"
+    },
+    "correct": "b",
+    "id": "port4_10"
+  },
+  {
+    "question": "Leia: “O menino procurou o brinquedo embaixo da cama, dentro do armário e atrás da porta. Finalmente, encontrou-o no sofá.” Onde estava o brinquedo?",
+    "options": {
+      "a": "Embaixo da cama",
+      "b": "Dentro do armário",
+      "c": "Atrás da porta",
+      "d": "No sofá",
+      "e": "Na cozinha"
+    },
+    "correct": "d",
+    "id": "port4_11"
+  },
+  {
+    "question": "Leia: “A praça recebeu novas árvores e bancos. Agora, os moradores têm mais sombra e lugares para descansar.” Qual mudança ocorreu na praça?",
+    "options": {
+      "a": "Ela foi transformada em estacionamento",
+      "b": "Recebeu árvores e bancos",
+      "c": "Foi fechada aos moradores",
+      "d": "Perdeu todas as plantas",
+      "e": "Virou uma escola"
+    },
+    "correct": "b",
+    "id": "port4_12"
+  },
+  {
+    "question": "Leia: “Mesmo sendo pequeno, o vaga-lume iluminava a noite.” Que ideia essa frase transmite?",
+    "options": {
+      "a": "Somente objetos grandes têm utilidade",
+      "b": "Algo pequeno também pode produzir um efeito importante",
+      "c": "O vaga-lume não brilha",
+      "d": "A noite é sempre clara",
+      "e": "O tamanho não pode ser observado"
+    },
+    "correct": "b",
+    "id": "port4_13"
+  },
+  {
+    "question": "Leia: “A equipe treinou bastante e, por isso, conseguiu vencer o campeonato.” Qual foi a causa da vitória apresentada no texto?",
+    "options": {
+      "a": "A equipe treinou bastante",
+      "b": "O campeonato foi cancelado",
+      "c": "Os jogadores não compareceram",
+      "d": "A equipe desistiu",
+      "e": "O jogo não aconteceu"
+    },
+    "correct": "a",
+    "id": "port4_14"
+  },
+  {
+    "question": "Leia: “Não jogue lixo no chão. Preserve a limpeza da nossa escola.” Qual é o objetivo principal desse aviso?",
+    "options": {
+      "a": "Convidar os alunos para uma festa",
+      "b": "Ensinar uma brincadeira",
+      "c": "Orientar os alunos a manter a escola limpa",
+      "d": "Anunciar uma venda",
+      "e": "Contar uma história"
+    },
+    "correct": "c",
+    "id": "port4_15"
+  },
+  {
+    "question": "O que é uma conjunção?",
+    "options": {
+      "a": "Uma palavra que liga palavras ou orações",
+      "b": "Uma palavra que indica somente ação",
+      "c": "Uma palavra que nomeia pessoas",
+      "d": "Uma palavra que substitui um substantivo",
+      "e": "Uma palavra que indica quantidade"
+    },
+    "correct": "a",
+    "id": "port4_16"
+  },
+  {
+    "question": "Qual conjunção geralmente indica adição de ideias?",
+    "options": {
+      "a": "Mas",
+      "b": "Porque",
+      "c": "E",
+      "d": "Embora",
+      "e": "Ou"
+    },
+    "correct": "c",
+    "id": "port4_17"
+  },
+  {
+    "question": "Qual conjunção expressa uma ideia de oposição?",
+    "options": {
+      "a": "E",
+      "b": "Mas",
+      "c": "Porque",
+      "d": "Portanto",
+      "e": "Quando"
+    },
+    "correct": "b",
+    "id": "port4_18"
+  },
+  {
+    "question": "A conjunção “porque” geralmente indica:",
+    "options": {
+      "a": "Alternativa",
+      "b": "Explicação ou causa",
+      "c": "Oposição",
+      "d": "Adição",
+      "e": "Conclusão"
+    },
+    "correct": "b",
+    "id": "port4_19"
+  },
+  {
+    "question": "A conjunção “ou” pode indicar:",
+    "options": {
+      "a": "Adição",
+      "b": "Oposição",
+      "c": "Alternância ou escolha",
+      "d": "Conclusão",
+      "e": "Explicação"
+    },
+    "correct": "c",
+    "id": "port4_20"
+  },
+  {
+    "question": "Complete: “Queria brincar, _____ precisava terminar a lição.” Qual conjunção indica oposição?",
+    "options": {
+      "a": "e",
+      "b": "mas",
+      "c": "porque",
+      "d": "ou",
+      "e": "portanto"
+    },
+    "correct": "b",
+    "id": "port4_21"
+  },
+  {
+    "question": "Complete: “Pedro levou o casaco _____ estava frio.” Qual palavra indica a causa?",
+    "options": {
+      "a": "mas",
+      "b": "ou",
+      "c": "porque",
+      "d": "e",
+      "e": "porém"
+    },
+    "correct": "c",
+    "id": "port4_22"
+  },
+  {
+    "question": "Em “Ana lavou a louça e Bruno secou os pratos”, a palavra “e” indica:",
+    "options": {
+      "a": "Oposição",
+      "b": "Adição de ações",
+      "c": "Dúvida",
+      "d": "Conclusão",
+      "e": "Condição"
+    },
+    "correct": "b",
+    "id": "port4_23"
+  },
+  {
+    "question": "Em “Você pode escolher suco ou água”, a palavra “ou” expressa:",
+    "options": {
+      "a": "Uma escolha",
+      "b": "Uma explicação",
+      "c": "Uma oposição",
+      "d": "Uma conclusão",
+      "e": "Uma causa"
+    },
+    "correct": "a",
+    "id": "port4_24"
+  },
+  {
+    "question": "Complete: “Estava chovendo, _____ fomos ao parque mesmo assim.” Qual conjunção mantém a ideia de oposição?",
+    "options": {
+      "a": "portanto",
+      "b": "mas",
+      "c": "porque",
+      "d": "e",
+      "e": "ou"
+    },
+    "correct": "b",
+    "id": "port4_25"
+  },
+  {
+    "question": "Leia: “Lucas não foi ao treino porque estava doente.” Por que Lucas não foi ao treino?",
+    "options": {
+      "a": "Porque estava doente",
+      "b": "Porque estava de férias",
+      "c": "Porque perdeu o ônibus",
+      "d": "Porque não havia treino",
+      "e": "Porque estava chovendo"
+    },
+    "correct": "a",
+    "id": "port4_26"
+  },
+  {
+    "question": "Em “Estudei bastante, portanto estou mais preparado”, a palavra “portanto” indica:",
+    "options": {
+      "a": "Uma conclusão",
+      "b": "Uma oposição",
+      "c": "Uma escolha",
+      "d": "Uma explicação de dúvida",
+      "e": "Uma adição simples"
+    },
+    "correct": "a",
+    "id": "port4_27"
+  },
+  {
+    "question": "Qual conjunção completa corretamente a frase? “_____ você se apressar, chegará a tempo.”",
+    "options": {
+      "a": "Se",
+      "b": "Mas",
+      "c": "E",
+      "d": "Porque",
+      "e": "Ou"
+    },
+    "correct": "a",
+    "id": "port4_28"
+  },
+  {
+    "question": "Leia: “Marina queria ir à festa, porém estava com febre.” A palavra “porém” poderia ser substituída, sem mudar o sentido, por:",
+    "options": {
+      "a": "E",
+      "b": "Porque",
+      "c": "Mas",
+      "d": "Ou",
+      "e": "Então"
+    },
+    "correct": "c",
+    "id": "port4_29"
+  },
+  {
+    "question": "Em “O sinal tocou e os estudantes entraram na sala”, qual relação a conjunção “e” estabelece?",
+    "options": {
+      "a": "Liga duas ações, acrescentando uma informação",
+      "b": "Apresenta uma dúvida",
+      "c": "Mostra uma causa",
+      "d": "Indica uma condição",
+      "e": "Apresenta uma oposição"
+    },
+    "correct": "a",
+    "id": "port4_30"
+  },
+  {
+    "question": "O que o verbo geralmente indica?",
+    "options": {
+      "a": "Ação, estado ou fenômeno da natureza",
+      "b": "Nome de pessoas e objetos",
+      "c": "Característica de um substantivo",
+      "d": "Ligação entre frases apenas",
+      "e": "Quantidade de elementos"
+    },
+    "correct": "a",
+    "id": "port4_31"
+  },
+  {
+    "question": "Qual tempo verbal indica uma ação que já aconteceu?",
+    "options": {
+      "a": "Presente",
+      "b": "Passado",
+      "c": "Futuro",
+      "d": "Infinitivo",
+      "e": "Imperativo"
+    },
+    "correct": "b",
+    "id": "port4_32"
+  },
+  {
+    "question": "Qual tempo verbal indica uma ação que acontece agora ou habitualmente?",
+    "options": {
+      "a": "Passado",
+      "b": "Futuro",
+      "c": "Presente",
+      "d": "Particípio",
+      "e": "Gerúndio"
+    },
+    "correct": "c",
+    "id": "port4_33"
+  },
+  {
+    "question": "Qual tempo verbal indica uma ação que ainda vai acontecer?",
+    "options": {
+      "a": "Pretérito",
+      "b": "Presente",
+      "c": "Futuro",
+      "d": "Infinitivo",
+      "e": "Particípio"
+    },
+    "correct": "c",
+    "id": "port4_34"
+  },
+  {
+    "question": "Na frase “As crianças brincaram no pátio”, o verbo está no:",
+    "options": {
+      "a": "Presente",
+      "b": "Passado",
+      "c": "Futuro",
+      "d": "Modo subjuntivo",
+      "e": "Infinitivo"
+    },
+    "correct": "b",
+    "id": "port4_35"
+  },
+  {
+    "question": "Ontem, Clara _____ um livro interessante. Qual forma completa corretamente a frase?",
+    "options": {
+      "a": "lê",
+      "b": "lerá",
+      "c": "leu",
+      "d": "lendo",
+      "e": "ler"
+    },
+    "correct": "c",
+    "id": "port4_36"
+  },
+  {
+    "question": "Todos os dias, meu pai _____ café pela manhã. Qual forma indica uma ação habitual no presente?",
+    "options": {
+      "a": "tomou",
+      "b": "tomará",
+      "c": "toma",
+      "d": "tomasse",
+      "e": "tomar"
+    },
+    "correct": "c",
+    "id": "port4_37"
+  },
+  {
+    "question": "Amanhã, nós _____ nossos avós. Qual forma verbal indica futuro?",
+    "options": {
+      "a": "visitamos ontem",
+      "b": "visitaremos",
+      "c": "visitávamos",
+      "d": "visitar",
+      "e": "visitando"
+    },
+    "correct": "b",
+    "id": "port4_38"
+  },
+  {
+    "question": "Na frase “Os pássaros cantam ao amanhecer”, o verbo “cantam” indica:",
+    "options": {
+      "a": "Uma ação no presente",
+      "b": "Uma ação no passado",
+      "c": "Uma ação no futuro",
+      "d": "Uma ordem",
+      "e": "Uma possibilidade no subjuntivo"
+    },
+    "correct": "a",
+    "id": "port4_39"
+  },
+  {
+    "question": "Qual frase apresenta um verbo no passado?",
+    "options": {
+      "a": "Eu estudo matemática.",
+      "b": "Nós viajaremos amanhã.",
+      "c": "Ela desenhou uma casa.",
+      "d": "Eles brincam no parque.",
+      "e": "Você aprenderá a lição."
+    },
+    "correct": "c",
+    "id": "port4_40"
+  },
+  {
+    "question": "Complete: “No próximo domingo, minha família _____ à praia.”",
+    "options": {
+      "a": "foi",
+      "b": "vai",
+      "c": "irá",
+      "d": "ia ontem",
+      "e": "indo"
+    },
+    "correct": "c",
+    "id": "port4_41"
+  },
+  {
+    "question": "Em “Quando era pequeno, João visitava a fazenda nas férias”, o verbo “visitava” indica:",
+    "options": {
+      "a": "Uma ação habitual no passado",
+      "b": "Uma ação que acontecerá amanhã",
+      "c": "Uma ação que ocorre neste instante",
+      "d": "Uma ordem",
+      "e": "Uma ação impossível"
+    },
+    "correct": "a",
+    "id": "port4_42"
+  },
+  {
+    "question": "Leia: “Neste momento, os alunos fazem uma atividade.” Em que tempo está o verbo “fazem”?",
+    "options": {
+      "a": "Passado",
+      "b": "Presente",
+      "c": "Futuro",
+      "d": "Infinitivo",
+      "e": "Particípio"
+    },
+    "correct": "b",
+    "id": "port4_43"
+  },
+  {
+    "question": "Qual alternativa apresenta a mesma ação em três tempos: passado, presente e futuro?",
+    "options": {
+      "a": "cantei – canto – cantarei",
+      "b": "canto – cantarei – cantei",
+      "c": "cantarei – cantei – canto",
+      "d": "cantar – cantando – cantado",
+      "e": "canto – canto – canto"
+    },
+    "correct": "a",
+    "id": "port4_44"
+  },
+  {
+    "question": "Marque a frase em que o verbo concorda corretamente com o sujeito.",
+    "options": {
+      "a": "Os menino brinca no quintal.",
+      "b": "As meninas estudam juntas.",
+      "c": "Nós gosta de música.",
+      "d": "Eu fizeram a tarefa.",
+      "e": "Eles correu para casa."
+    },
+    "correct": "b",
+    "id": "port4_45"
+  },
+  {
+    "question": "O modo subjuntivo é usado, geralmente, para expressar:",
+    "options": {
+      "a": "Certeza de um fato",
+      "b": "Dúvida, desejo, hipótese ou possibilidade",
+      "c": "Uma ordem direta",
+      "d": "Somente ações concluídas",
+      "e": "Apenas fatos do passado"
+    },
+    "correct": "b",
+    "id": "port4_46"
+  },
+  {
+    "question": "Qual frase apresenta um verbo no modo subjuntivo?",
+    "options": {
+      "a": "Eu estudo todos os dias.",
+      "b": "Talvez ela chegue cedo.",
+      "c": "Ontem ele chegou.",
+      "d": "Nós viajaremos amanhã.",
+      "e": "Eles brincaram no pátio."
+    },
+    "correct": "b",
+    "id": "port4_47"
+  },
+  {
+    "question": "Na frase “Espero que você consiga”, o verbo “consiga” expressa:",
+    "options": {
+      "a": "Uma certeza sobre o passado",
+      "b": "Um desejo ou expectativa",
+      "c": "Uma ordem",
+      "d": "Uma ação já concluída",
+      "e": "Uma ação habitual"
+    },
+    "correct": "b",
+    "id": "port4_48"
+  },
+  {
+    "question": "Qual expressão costuma aparecer em frases com verbos no subjuntivo?",
+    "options": {
+      "a": "Com certeza",
+      "b": "Talvez",
+      "c": "Ontem",
+      "d": "Agora mesmo",
+      "e": "Todos os dias"
+    },
+    "correct": "b",
+    "id": "port4_49"
+  },
+  {
+    "question": "Em “Se eu tivesse tempo, viajaria”, a forma “tivesse” está no modo:",
+    "options": {
+      "a": "Indicativo",
+      "b": "Imperativo",
+      "c": "Subjuntivo",
+      "d": "Infinitivo",
+      "e": "Gerúndio"
+    },
+    "correct": "c",
+    "id": "port4_50"
+  },
+  {
+    "question": "Complete: “Espero que amanhã _____ sol.”",
+    "options": {
+      "a": "faz",
+      "b": "fez",
+      "c": "faça",
+      "d": "fará ontem",
+      "e": "fazendo"
+    },
+    "correct": "c",
+    "id": "port4_51"
+  },
+  {
+    "question": "Complete: “Talvez meus amigos _____ à festa.”",
+    "options": {
+      "a": "vêm",
+      "b": "vieram",
+      "c": "venham",
+      "d": "virão ontem",
+      "e": "vindo"
+    },
+    "correct": "c",
+    "id": "port4_52"
+  },
+  {
+    "question": "Qual alternativa completa corretamente: “É possível que ela _____ a resposta.”",
+    "options": {
+      "a": "sabe",
+      "b": "soube",
+      "c": "saiba",
+      "d": "saberá",
+      "e": "sabendo"
+    },
+    "correct": "c",
+    "id": "port4_53"
+  },
+  {
+    "question": "Complete: “Se nós _____ mais cedo, não perderíamos o ônibus.”",
+    "options": {
+      "a": "saímos",
+      "b": "sairemos",
+      "c": "saíssemos",
+      "d": "saímos ontem",
+      "e": "sair"
+    },
+    "correct": "c",
+    "id": "port4_54"
+  },
+  {
+    "question": "Em “Tomara que você passe na prova”, o verbo “passe” indica:",
+    "options": {
+      "a": "Uma ordem",
+      "b": "Um desejo",
+      "c": "Uma certeza do passado",
+      "d": "Uma ação habitual",
+      "e": "Uma ação concluída"
+    },
+    "correct": "b",
+    "id": "port4_55"
+  },
+  {
+    "question": "A professora disse: “Quero que todos _____ atenção à explicação.” Qual forma está correta?",
+    "options": {
+      "a": "prestam",
+      "b": "prestaram",
+      "c": "prestem",
+      "d": "prestarão",
+      "e": "prestando"
+    },
+    "correct": "c",
+    "id": "port4_56"
+  },
+  {
+    "question": "Qual frase apresenta uma hipótese?",
+    "options": {
+      "a": "Hoje está calor.",
+      "b": "Ontem choveu muito.",
+      "c": "Se eu ganhasse na loteria, ajudaria minha família.",
+      "d": "Amanhã tenho aula.",
+      "e": "O cachorro latiu."
+    },
+    "correct": "c",
+    "id": "port4_57"
+  },
+  {
+    "question": "Complete: “Embora _____ cansada, Júlia continuará estudando.”",
+    "options": {
+      "a": "está",
+      "b": "esteve",
+      "c": "esteja",
+      "d": "estará",
+      "e": "estar"
+    },
+    "correct": "c",
+    "id": "port4_58"
+  },
+  {
+    "question": "Em qual alternativa o verbo destacado expressa uma possibilidade?",
+    "options": {
+      "a": "Talvez nós **viajemos** nas férias.",
+      "b": "Nós viajamos ontem.",
+      "c": "Nós viajamos todos os anos.",
+      "d": "Nós viajaremos amanhã com certeza.",
+      "e": "Nós estamos viajando agora."
+    },
+    "correct": "a",
+    "id": "port4_59"
+  },
+  {
+    "question": "Leia: “Caso chova, a partida será adiada.” A forma verbal “chova” foi usada porque a chuva é apresentada como:",
+    "options": {
+      "a": "Um fato que já aconteceu",
+      "b": "Uma possibilidade ou condição",
+      "c": "Uma ação habitual comprovada",
+      "d": "Uma ordem",
+      "e": "Uma certeza absoluta"
+    },
+    "correct": "b",
+    "id": "port4_60"
+  }
+]

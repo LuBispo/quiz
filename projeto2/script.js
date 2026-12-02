@@ -8,7 +8,8 @@ const themes = [
   { name: 'Língua Portuguesa', file: 'projeto2/portugues.json' },
   { name: 'Matemática', file: 'projeto2/matematica.json' },
   { name: 'Inglês', file: 'projeto2/ingles.json' },
-  { name: 'Lingua Portuguesa - 4ª unidade', file: 'projeto2/lingua_portuguesa_4_unidade.json' }
+  { name: 'Lingua Portuguesa - 4ª unidade', file: 'projeto2/lingua_portuguesa_4_unidade.json' },
+  { name: 'Matemática - 4ª unidade', file: 'projeto2/matematica_4_unidade.json' }
 ];
 
 const QUESTOES_POR_TENTATIVA = 10; // tamanho alvo de cada avaliação

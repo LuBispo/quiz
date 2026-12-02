@@ -1,0 +1,722 @@
+[
+  {
+    "question": "Qual é o instrumento usado para medir a temperatura do corpo humano, dos alimentos ou do ambiente?",
+    "options": {
+      "a": "Balança",
+      "b": "Termômetro",
+      "c": "Cronômetro",
+      "d": "Régua",
+      "e": "Bússola"
+    },
+    "correct": "b",
+    "id": "mat5_01"
+  },
+  {
+    "question": "No Brasil, qual é a unidade de medida mais usada no dia a dia para indicar a temperatura?",
+    "options": {
+      "a": "Metro quadrado (m²)",
+      "b": "Grau Celsius (°C)",
+      "c": "Quilograma (kg)",
+      "d": "Litro (L)",
+      "e": "Minuto (min)"
+    },
+    "correct": "b",
+    "id": "mat5_02"
+  },
+  {
+    "question": "Em condições normais ao nível do mar, em qual temperatura a água pura passa do estado líquido para o estado sólido (congela)?",
+    "options": {
+      "a": "100 °C",
+      "b": "37 °C",
+      "c": "0 °C",
+      "d": "25 °C",
+      "e": "50 °C"
+    },
+    "correct": "c",
+    "id": "mat5_03"
+  },
+  {
+    "question": "Em condições normais ao nível do mar, em qual temperatura a água pura ferve?",
+    "options": {
+      "a": "0 °C",
+      "b": "10 °C",
+      "c": "36,5 °C",
+      "d": "100 °C",
+      "e": "200 °C"
+    },
+    "correct": "d",
+    "id": "mat5_04"
+  },
+  {
+    "question": "Quando a previsão do tempo indica uma temperatura negativa, como -4 °C, isso significa que a temperatura está:",
+    "options": {
+      "a": "Acima de 4 °C",
+      "b": "Exatamente igual a 0 °C",
+      "c": "Abaixo de 0 °C",
+      "d": "Acima de 100 °C",
+      "e": "Agradável para ir à praia"
+    },
+    "correct": "c",
+    "id": "mat5_05"
+  },
+  {
+    "question": "Quantos minutos correspondem a 1 hora completa?",
+    "options": {
+      "a": "30 minutos",
+      "b": "45 minutos",
+      "c": "60 minutos",
+      "d": "90 minutos",
+      "e": "100 minutos"
+    },
+    "correct": "c",
+    "id": "mat5_06"
+  },
+  {
+    "question": "Um período de 100 anos recebe o nome de:",
+    "options": {
+      "a": "Década",
+      "b": "Biênio",
+      "c": "Semestre",
+      "d": "Século",
+      "e": "Milênio"
+    },
+    "correct": "d",
+    "id": "mat5_07"
+  },
+  {
+    "question": "Qual é a diferença principal entre um ano comum e um ano bissexto?",
+    "options": {
+      "a": "O ano bissexto tem 13 meses",
+      "b": "O ano bissexto tem 366 dias, pois fevereiro ganha o dia 29",
+      "c": "O ano bissexto tem apenas 360 dias",
+      "d": "No ano bissexto, cada dia tem 25 horas",
+      "e": "O ano bissexto acontece a cada 10 anos"
+    },
+    "correct": "b",
+    "id": "mat5_08"
+  },
+  {
+    "question": "Quantos meses formam um trimestre e um semestre, respectivamente?",
+    "options": {
+      "a": "2 meses e 4 meses",
+      "b": "3 meses e 6 meses",
+      "c": "4 meses e 8 meses",
+      "d": "6 meses e 12 meses",
+      "e": "3 meses e 12 meses"
+    },
+    "correct": "b",
+    "id": "mat5_09"
+  },
+  {
+    "question": "Quantos segundos existem em 1 minuto?",
+    "options": {
+      "a": "10 segundos",
+      "b": "30 segundos",
+      "c": "50 segundos",
+      "d": "60 segundos",
+      "e": "120 segundos"
+    },
+    "correct": "d",
+    "id": "mat5_10"
+  },
+  {
+    "question": "Na Matemática, a medida da extensão de uma superfície plana é chamada de:",
+    "options": {
+      "a": "Perímetro",
+      "b": "Área",
+      "c": "Volume",
+      "d": "Massa",
+      "e": "Temperatura"
+    },
+    "correct": "b",
+    "id": "mat5_11"
+  },
+  {
+    "question": "Qual unidade de medida é usada para indicar a área de uma superfície, como o piso de uma sala?",
+    "options": {
+      "a": "Metro (m)",
+      "b": "Quilograma (kg)",
+      "c": "Metro quadrado (m²)",
+      "d": "Litro (L)",
+      "e": "Segundo (s)"
+    },
+    "correct": "c",
+    "id": "mat5_12"
+  },
+  {
+    "question": "Como calculamos a área de uma superfície retangular?",
+    "options": {
+      "a": "Somando apenas dois lados",
+      "b": "Multiplicando a medida do comprimento pela medida da largura",
+      "c": "Dividindo o comprimento pela largura",
+      "d": "Subtraindo a largura do comprimento",
+      "e": "Multiplicando o comprimento por 4"
+    },
+    "correct": "b",
+    "id": "mat5_13"
+  },
+  {
+    "question": "Qual das opções abaixo representa uma superfície curva e não plana?",
+    "options": {
+      "a": "O tampo de uma mesa retangular",
+      "b": "Uma folha de caderno esticada sobre a carteira",
+      "c": "A casca externa de uma bola de futebol",
+      "d": "O quadro branco da sala de aula",
+      "e": "Um azulejo quadrado na parede"
+    },
+    "correct": "c",
+    "id": "mat5_14"
+  },
+  {
+    "question": "Qual é a diferença entre área e perímetro de uma figura plana?",
+    "options": {
+      "a": "Área é o contorno e perímetro é a parte de dentro",
+      "b": "Área mede a superfície interna e perímetro mede o comprimento do contorno",
+      "c": "Os dois significam exatamente a mesma coisa",
+      "d": "Perímetro é medido em m² e área em metros",
+      "e": "Área só existe em círculos e perímetro só em quadrados"
+    },
+    "correct": "b",
+    "id": "mat5_15"
+  },
+  {
+    "question": "O que é um segmento de reta?",
+    "options": {
+      "a": "Uma linha infinita para os dois lados, sem começo e sem fim",
+      "b": "Uma parte da reta que possui um ponto de início e um ponto de fim",
+      "c": "Uma linha curva fechada, como um círculo",
+      "d": "Um ponto isolado no espaço",
+      "e": "Uma linha que tem começo, mas não tem fim"
+    },
+    "correct": "b",
+    "id": "mat5_16"
+  },
+  {
+    "question": "Como costumamos representar e nomear um segmento de reta que começa no ponto A e termina no ponto B?",
+    "options": {
+      "a": "Segmento AB (com um traço acima das letras)",
+      "b": "Ângulo AB",
+      "c": "Área AB",
+      "d": "Círculo AB",
+      "e": "Ponto AB"
+    },
+    "correct": "a",
+    "id": "mat5_17"
+  },
+  {
+    "question": "Dois segmentos de reta que estão no mesmo plano e nunca se cruzam, mantendo sempre a mesma distância entre si, são chamados de:",
+    "options": {
+      "a": "Perpendiculares",
+      "b": "Paralelos",
+      "c": "Curvos",
+      "d": "Circulares",
+      "e": "Opostos"
+    },
+    "correct": "b",
+    "id": "mat5_18"
+  },
+  {
+    "question": "Dois segmentos de reta que se cruzam formando exatamente um ângulo reto (de 90°) são chamados de:",
+    "options": {
+      "a": "Paralelos",
+      "b": "Perpendiculares",
+      "c": "Abertos",
+      "d": "Inclinados sem encontro",
+      "e": "Iguais"
+    },
+    "correct": "b",
+    "id": "mat5_19"
+  },
+  {
+    "question": "Quantos segmentos de reta formam os lados de um triângulo e de um quadrado, respectivamente?",
+    "options": {
+      "a": "2 e 3 segmentos",
+      "b": "3 e 4 segmentos",
+      "c": "4 e 5 segmentos",
+      "d": "3 e 6 segmentos",
+      "e": "1 e 2 segmentos"
+    },
+    "correct": "b",
+    "id": "mat5_20"
+  },
+  {
+    "question": "Ao acordar às 6h da manhã, Lucas viu no termômetro que a temperatura era de 17 °C. Ao meio-dia, a temperatura subiu 11 °C, mas às 20h caiu 6 °C em relação ao meio-dia. Qual era a temperatura às 20h?",
+    "options": {
+      "a": "28 °C",
+      "b": "22 °C",
+      "c": "12 °C",
+      "d": "34 °C",
+      "e": "16 °C"
+    },
+    "correct": "b",
+    "id": "mat5_21"
+  },
+  {
+    "question": "Em uma cidade da serra, o termômetro marcava 4 °C à tarde. Durante a madrugada, uma frente fria fez a temperatura cair 7 °C. Qual temperatura o termômetro passou a marcar?",
+    "options": {
+      "a": "3 °C",
+      "b": "11 °C",
+      "c": "-3 °C",
+      "d": "-11 °C",
+      "e": "0 °C"
+    },
+    "correct": "c",
+    "id": "mat5_22"
+  },
+  {
+    "question": "A temperatura normal do corpo de Marina é 36,5 °C. Quando estava com febre, o termômetro marcou 39,2 °C. Quantos graus Celsius a temperatura dela subiu acima do normal?",
+    "options": {
+      "a": "2,7 °C",
+      "b": "3,3 °C",
+      "c": "2,3 °C",
+      "d": "3,7 °C",
+      "e": "1,7 °C"
+    },
+    "correct": "a",
+    "id": "mat5_23"
+  },
+  {
+    "question": "Um freezer comercial estava regulado em -18 °C. Após uma queda de energia, a temperatura interna subiu 13 °C. Qual passou a ser a temperatura dentro do freezer?",
+    "options": {
+      "a": "-31 °C",
+      "b": "5 °C",
+      "c": "-5 °C",
+      "d": "31 °C",
+      "e": "-13 °C"
+    },
+    "correct": "c",
+    "id": "mat5_24"
+  },
+  {
+    "question": "Em um mesmo dia, a temperatura mínima registrada em Curitiba foi de 9 °C e a máxima foi de 24 °C. Qual foi a variação (diferença) entre a temperatura máxima e a mínima desse dia?",
+    "options": {
+      "a": "33 °C",
+      "b": "13 °C",
+      "c": "15 °C",
+      "d": "16 °C",
+      "e": "14 °C"
+    },
+    "correct": "c",
+    "id": "mat5_25"
+  },
+  {
+    "question": "Para assar um bolo, o forno precisa atingir 180 °C. Ao ligá-lo, a temperatura interna era de 25 °C e subia 31 °C a cada minuto. Em quantos minutos o forno atingiu exatamente 180 °C?",
+    "options": {
+      "a": "4 minutos",
+      "b": "5 minutos",
+      "c": "6 minutos",
+      "d": "7 minutos",
+      "e": "8 minutos"
+    },
+    "correct": "b",
+    "id": "mat5_26"
+  },
+  {
+    "question": "Na segunda-feira, a temperatura máxima foi 29 °C. Na terça-feira, caiu 4 °C. Na quarta-feira, subiu 2 °C em relação à terça. Na quinta-feira, caiu 5 °C em relação à quarta. Qual foi a temperatura máxima na quinta-feira?",
+    "options": {
+      "a": "20 °C",
+      "b": "22 °C",
+      "c": "24 °C",
+      "d": "27 °C",
+      "e": "18 °C"
+    },
+    "correct": "b",
+    "id": "mat5_27"
+  },
+  {
+    "question": "Uma bebida estava a 26 °C e foi colocada na geladeira. A cada 15 minutos, sua temperatura diminui 4 °C. Qual será a temperatura dessa bebida após 1 hora na geladeira?",
+    "options": {
+      "a": "22 °C",
+      "b": "14 °C",
+      "c": "10 °C",
+      "d": "6 °C",
+      "e": "16 °C"
+    },
+    "correct": "c",
+    "id": "mat5_28"
+  },
+  {
+    "question": "Em uma estação de pesquisa na Antártida, o termômetro marcava -12 °C pela manhã e caiu para -21 °C à noite. Quantos graus Celsius a temperatura baixou?",
+    "options": {
+      "a": "9 °C",
+      "b": "33 °C",
+      "c": "11 °C",
+      "d": "8 °C",
+      "e": "19 °C"
+    },
+    "correct": "a",
+    "id": "mat5_29"
+  },
+  {
+    "question": "As temperaturas máximas de quatro dias seguidos em Salvador foram: 30 °C, 32 °C, 29 °C e 33 °C. Qual foi a temperatura média máxima desses quatro dias?",
+    "options": {
+      "a": "30 °C",
+      "b": "31 °C",
+      "c": "32 °C",
+      "d": "31,5 °C",
+      "e": "30,5 °C"
+    },
+    "correct": "b",
+    "id": "mat5_30"
+  },
+  {
+    "question": "Um filme começou às 14h35 e teve duração de 1 hora e 50 minutos. A que horas esse filme terminou?",
+    "options": {
+      "a": "15h85",
+      "b": "16h15",
+      "c": "16h25",
+      "d": "15h25",
+      "e": "16h35"
+    },
+    "correct": "c",
+    "id": "mat5_31"
+  },
+  {
+    "question": "Pedro saiu de casa às 7h40 para ir à escola e chegou às 8h15. Na volta, pegou trânsito e levou o dobro desse tempo. Quantos minutos Pedro gastou no total, somando ida e volta?",
+    "options": {
+      "a": "35 minutos",
+      "b": "70 minutos",
+      "c": "105 minutos",
+      "d": "95 minutos",
+      "e": "115 minutos"
+    },
+    "correct": "c",
+    "id": "mat5_32"
+  },
+  {
+    "question": "Uma partida de futebol tem dois tempos de 45 minutos, um intervalo de 15 minutos e, nesse jogo, o juiz deu 4 minutos de acréscimo no primeiro tempo e 6 minutos no segundo tempo. Qual foi a duração total do evento, em horas e minutos?",
+    "options": {
+      "a": "1 hora e 45 minutos",
+      "b": "1 hora e 55 minutos",
+      "c": "2 horas",
+      "d": "2 horas e 5 minutos",
+      "e": "1 hora e 50 minutos"
+    },
+    "correct": "b",
+    "id": "mat5_33"
+  },
+  {
+    "question": "Um ônibus de viagem partiu da rodoviária às 22h15 de sexta-feira e chegou ao destino às 6h40 de sábado. Quanto tempo durou essa viagem?",
+    "options": {
+      "a": "7 horas e 25 minutos",
+      "b": "8 horas e 25 minutos",
+      "c": "8 horas e 55 minutos",
+      "d": "9 horas e 25 minutos",
+      "e": "15 horas e 35 minutos"
+    },
+    "correct": "b",
+    "id": "mat5_34"
+  },
+  {
+    "question": "Clara estuda piano durante 40 minutos por dia, de segunda a sexta-feira. Ao final de 3 semanas completas nesse ritmo, quantas horas ela terá estudado?",
+    "options": {
+      "a": "6 horas",
+      "b": "8 horas",
+      "c": "10 horas",
+      "d": "12 horas",
+      "e": "15 horas"
+    },
+    "correct": "c",
+    "id": "mat5_35"
+  },
+  {
+    "question": "Um atleta completou uma prova de corrida em 3 minutos e 48 segundos. Quantos segundos ele levou ao todo para terminar a prova?",
+    "options": {
+      "a": "188 segundos",
+      "b": "228 segundos",
+      "c": "348 segundos",
+      "d": "208 segundos",
+      "e": "248 segundos"
+    },
+    "correct": "b",
+    "id": "mat5_36"
+  },
+  {
+    "question": "Uma máquina fabrica 1 peça a cada 20 segundos. Trabalhando sem parar durante 1 hora e meia, quantas peças essa máquina produz?",
+    "options": {
+      "a": "180 peças",
+      "b": "240 peças",
+      "c": "270 peças",
+      "d": "300 peças",
+      "e": "90 peças"
+    },
+    "correct": "c",
+    "id": "mat5_37"
+  },
+  {
+    "question": "Um remédio deve ser tomado de 8 em 8 horas. Se Rafael tomou a primeira dose às 7h da manhã de segunda-feira, a que horas ele tomará a quarta dose?",
+    "options": {
+      "a": "23h de segunda-feira",
+      "b": "7h da manhã de terça-feira",
+      "c": "15h de terça-feira",
+      "d": "1h da manhã de terça-feira",
+      "e": "23h de terça-feira"
+    },
+    "correct": "b",
+    "id": "mat5_38"
+  },
+  {
+    "question": "Uma exposição de arte ficou aberta ao público por 2 semanas e 5 dias. Quantas horas essa exposição ficou aberta se ela funcionava 6 horas por dia?",
+    "options": {
+      "a": "84 horas",
+      "b": "104 horas",
+      "c": "114 horas",
+      "d": "120 horas",
+      "e": "96 horas"
+    },
+    "correct": "c",
+    "id": "mat5_39"
+  },
+  {
+    "question": "Se o dia 10 de abril caiu em uma quarta-feira, em qual dia da semana caiu o dia 28 de abril desse mesmo ano?",
+    "options": {
+      "a": "Sexta-feira",
+      "b": "Sábado",
+      "c": "Domingo",
+      "d": "Segunda-feira",
+      "e": "Terça-feira"
+    },
+    "correct": "c",
+    "id": "mat5_40"
+  },
+  {
+    "question": "Uma sala de aula retangular mede 8 metros de comprimento por 6 metros de largura. Qual é a área total do piso dessa sala?",
+    "options": {
+      "a": "14 m²",
+      "b": "28 m²",
+      "c": "48 m²",
+      "d": "64 m²",
+      "e": "36 m²"
+    },
+    "correct": "c",
+    "id": "mat5_41"
+  },
+  {
+    "question": "Um jardim quadrado tem 9 metros de lado. Se o jardineiro plantar grama em metade dessa área, quantos metros quadrados ficarão com grama?",
+    "options": {
+      "a": "18 m²",
+      "b": "36 m²",
+      "c": "40,5 m²",
+      "d": "81 m²",
+      "e": "45 m²"
+    },
+    "correct": "c",
+    "id": "mat5_42"
+  },
+  {
+    "question": "Um terreno retangular tem área de 120 m². Sabendo que sua largura mede 8 metros, qual é a medida do seu comprimento?",
+    "options": {
+      "a": "12 metros",
+      "b": "14 metros",
+      "c": "15 metros",
+      "d": "16 metros",
+      "e": "20 metros"
+    },
+    "correct": "c",
+    "id": "mat5_43"
+  },
+  {
+    "question": "Para cobrir o piso de uma cozinha retangular de 5 m por 4 m, foram usados azulejos quadrados com área de 1 m² cada. Se cada caixa vem com 4 azulejos, quantas caixas foram necessárias para cobrir todo o piso?",
+    "options": {
+      "a": "4 caixas",
+      "b": "5 caixas",
+      "c": "16 caixas",
+      "d": "20 caixas",
+      "e": "9 caixas"
+    },
+    "correct": "b",
+    "id": "mat5_44"
+  },
+  {
+    "question": "Um cartaz retangular tem 90 cm de comprimento e 60 cm de largura. Dentro dele, foi colada uma foto quadrada de 30 cm de lado. Qual é a área da parte do cartaz que ficou livre ao redor da foto?",
+    "options": {
+      "a": "5.400 cm²",
+      "b": "4.500 cm²",
+      "c": "3.600 cm²",
+      "d": "900 cm²",
+      "e": "4.800 cm²"
+    },
+    "correct": "b",
+    "id": "mat5_45"
+  },
+  {
+    "question": "Um pátio tem o formato de uma letra L formada por dois retângulos: um de 10 m por 4 m e outro de 6 m por 3 m, sem sobreposição. Qual é a área total desse pátio?",
+    "options": {
+      "a": "40 m²",
+      "b": "18 m²",
+      "c": "58 m²",
+      "d": "68 m²",
+      "e": "48 m²"
+    },
+    "correct": "c",
+    "id": "mat5_46"
+  },
+  {
+    "question": "Um muro retangular de 12 metros de comprimento por 2 metros de altura será pintado. Se 1 lata de tinta pinta exatamente 8 m² de superfície, quantas latas serão necessárias para pintar o muro inteiro?",
+    "options": {
+      "a": "2 latas",
+      "b": "3 latas",
+      "c": "4 latas",
+      "d": "6 latas",
+      "e": "8 latas"
+    },
+    "correct": "b",
+    "id": "mat5_47"
+  },
+  {
+    "question": "A superfície de uma mesa quadrada tem perímetro igual a 240 cm. Qual é a área dessa mesa?",
+    "options": {
+      "a": "60 cm²",
+      "b": "240 cm²",
+      "c": "3.600 cm²",
+      "d": "1.600 cm²",
+      "e": "4.800 cm²"
+    },
+    "correct": "c",
+    "id": "mat5_48"
+  },
+  {
+    "question": "Um tapete retangular de 3 m por 2 m foi colocado no centro de uma sala quadrada de 5 m de lado. Quantos metros quadrados do piso da sala ficaram descobertos?",
+    "options": {
+      "a": "6 m²",
+      "b": "19 m²",
+      "c": "25 m²",
+      "d": "31 m²",
+      "e": "15 m²"
+    },
+    "correct": "b",
+    "id": "mat5_49"
+  },
+  {
+    "question": "Se dobrarmos a medida do lado de um quadrado que tinha 4 cm de lado, o que acontece com a área da sua superfície?",
+    "options": {
+      "a": "Ela também dobra, passando para 32 cm²",
+      "b": "Ela quadruplica, passando para 64 cm²",
+      "c": "Ela aumenta apenas 4 cm²",
+      "d": "Ela continua igual a 16 cm²",
+      "e": "Ela triplica, passando para 48 cm²"
+    },
+    "correct": "b",
+    "id": "mat5_50"
+  },
+  {
+    "question": "Em uma linha reta, estão marcados os pontos A, B e C nessa ordem. Se o segmento AB mede 7 cm e o segmento BC mede 12 cm, qual é a medida do segmento AC?",
+    "options": {
+      "a": "5 cm",
+      "b": "17 cm",
+      "c": "19 cm",
+      "d": "84 cm",
+      "e": "14 cm"
+    },
+    "correct": "c",
+    "id": "mat5_51"
+  },
+  {
+    "question": "Um segmento de reta PQ mede 28 cm. O ponto M foi marcado exatamente na metade desse segmento (ponto médio). Qual é a medida do segmento PM?",
+    "options": {
+      "a": "7 cm",
+      "b": "14 cm",
+      "c": "28 cm",
+      "d": "56 cm",
+      "e": "12 cm"
+    },
+    "correct": "b",
+    "id": "mat5_52"
+  },
+  {
+    "question": "Sobre uma mesma reta, os pontos D, E, F e G aparecem nessa ordem. Sabe-se que DG = 30 cm, DE = 8 cm e FG = 9 cm. Quanto mede o segmento EF?",
+    "options": {
+      "a": "17 cm",
+      "b": "13 cm",
+      "c": "22 cm",
+      "d": "21 cm",
+      "e": "15 cm"
+    },
+    "correct": "b",
+    "id": "mat5_53"
+  },
+  {
+    "question": "Uma formiga caminhou sobre uma folha seguindo 4 segmentos de reta consecutivos: primeiro 6 cm para a direita, depois 5 cm para cima, depois 4 cm para a direita e, por fim, 3 cm para baixo. Qual foi a distância total percorrida pela formiga?",
+    "options": {
+      "a": "15 cm",
+      "b": "18 cm",
+      "c": "20 cm",
+      "d": "12 cm",
+      "e": "16 cm"
+    },
+    "correct": "b",
+    "id": "mat5_54"
+  },
+  {
+    "question": "Um arame reto de 1 metro de comprimento será cortado em segmentos de reta iguais de 20 cm cada um. Quantos segmentos serão obtidos e quantos cortes serão feitos no arame?",
+    "options": {
+      "a": "5 segmentos e 5 cortes",
+      "b": "5 segmentos e 4 cortes",
+      "c": "4 segmentos e 4 cortes",
+      "d": "6 segmentos e 5 cortes",
+      "e": "10 segmentos e 9 cortes"
+    },
+    "correct": "b",
+    "id": "mat5_55"
+  },
+  {
+    "question": "Uma figura geométrica fechada é formada por 5 segmentos de reta de mesma medida. Se a soma de todos esses segmentos é igual a 45 cm, quanto mede cada segmento?",
+    "options": {
+      "a": "7 cm",
+      "b": "8 cm",
+      "c": "9 cm",
+      "d": "10 cm",
+      "e": "5 cm"
+    },
+    "correct": "c",
+    "id": "mat5_56"
+  },
+  {
+    "question": "Na régua de Sofia, a ponta de um lápis está alinhada exatamente na marca de 3,5 cm e a outra extremidade está na marca de 16 cm. Qual é o comprimento do segmento de reta que representa esse lápis?",
+    "options": {
+      "a": "19,5 cm",
+      "b": "13,5 cm",
+      "c": "12,5 cm",
+      "d": "13 cm",
+      "e": "12 cm"
+    },
+    "correct": "c",
+    "id": "mat5_57"
+  },
+  {
+    "question": "Um segmento AB mede 15 cm. Um segmento CD tem o dobro da medida de AB, e um segmento EF tem 7 cm a menos que CD. Quanto mede o segmento EF?",
+    "options": {
+      "a": "30 cm",
+      "b": "23 cm",
+      "c": "8 cm",
+      "d": "37 cm",
+      "e": "22 cm"
+    },
+    "correct": "b",
+    "id": "mat5_58"
+  },
+  {
+    "question": "Observando a letra maiúscula E desenhada apenas com traços retos, quantos segmentos de reta ao todo são necessários para formá-la?",
+    "options": {
+      "a": "2 segmentos",
+      "b": "3 segmentos",
+      "c": "4 segmentos",
+      "d": "5 segmentos",
+      "e": "6 segmentos"
+    },
+    "correct": "c",
+    "id": "mat5_59"
+  },
+  {
+    "question": "Em um mapa de bairro, a Rua das Flores e a Rua do Sol são representadas por segmentos de reta paralelos. A Avenida Central cruza as duas ruas formando ângulos de 90° com ambas. Como são os segmentos da Avenida Central em relação a cada uma dessas duas ruas?",
+    "options": {
+      "a": "Paralelos",
+      "b": "Perpendiculares",
+      "c": "Curvos",
+      "d": "Sem ponto de encontro",
+      "e": "Idênticos"
+    },
+    "correct": "b",
+    "id": "mat5_60"
+  }
+]

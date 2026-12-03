@@ -1,0 +1,722 @@
+[
+  {
+    "question": "Quando uma pessoa passa muito tempo comendo menos nutrientes e calorias do que o corpo precisa para funcionar bem, ela pode desenvolver qual problema de saúde?",
+    "options": {
+      "a": "Desnutrição",
+      "b": "Obesidade",
+      "c": "Cárie apenas por excesso de água",
+      "d": "Aumento exagerado de massa muscular",
+      "e": "Alergia respiratória"
+    },
+    "correct": "a",
+    "id": "cien5_01"
+  },
+  {
+    "question": "A anemia ferropriva é um problema comum na infância causado principalmente pela falta de qual mineral na alimentação?",
+    "options": {
+      "a": "Cálcio",
+      "b": "Ferro",
+      "c": "Sódio",
+      "d": "Flúor",
+      "e": "Iodo"
+    },
+    "correct": "b",
+    "id": "cien5_02"
+  },
+  {
+    "question": "Uma criança sente muito cansaço, fraqueza, tontura e palidez na pele. O médico explicou que faltam alimentos como feijão, lentilha, carnes e folhas verde-escuras em seu prato. Qual condição provavelmente ela apresenta?",
+    "options": {
+      "a": "Obesidade",
+      "b": "Anemia por falta de ferro",
+      "c": "Hipertensão arterial",
+      "d": "Excesso de vitaminas",
+      "e": "Cárie dentária"
+    },
+    "correct": "b",
+    "id": "cien5_03"
+  },
+  {
+    "question": "O acúmulo excessivo de gordura no corpo, causado geralmente pelo consumo exagerado de alimentos muito calóricos aliado à falta de atividade física, é chamado de:",
+    "options": {
+      "a": "Desnutrição",
+      "b": "Anemia",
+      "c": "Obesidade",
+      "d": "Raquitismo",
+      "e": "Desidratação"
+    },
+    "correct": "c",
+    "id": "cien5_04"
+  },
+  {
+    "question": "O consumo exagerado de sal (sódio), presente em salgadinhos de pacote, embutidos e temperos prontos, aumenta o risco de qual problema de saúde?",
+    "options": {
+      "a": "Hipertensão arterial (pressão alta)",
+      "b": "Falta de energia imediata",
+      "c": "Cegueira noturna",
+      "d": "Raquitismo infantil",
+      "e": "Queda na pressão arterial"
+    },
+    "correct": "a",
+    "id": "cien5_05"
+  },
+  {
+    "question": "Comer doces, balas e refrigerantes com muita frequência, especialmente sem escovar os dentes depois, favorece o surgimento de:",
+    "options": {
+      "a": "Anemia",
+      "b": "Cáries nos dentes",
+      "c": "Raquitismo",
+      "d": "Bócio",
+      "e": "Falta de sódio"
+    },
+    "correct": "b",
+    "id": "cien5_06"
+  },
+  {
+    "question": "O diabetes tipo 2 é uma doença que pode ser favorecida pelo excesso de peso e pelo consumo exagerado de açúcares e massas refinadas. O que acontece no corpo de quem tem diabetes?",
+    "options": {
+      "a": "O sangue fica com excesso de glicose (açúcar)",
+      "b": "Os ossos ficam moles por falta de cálcio",
+      "c": "O estômago deixa de digerir água",
+      "d": "Os pulmões produzem açúcar em excesso",
+      "e": "A temperatura do corpo cai abaixo de 30 °C"
+    },
+    "correct": "a",
+    "id": "cien5_07"
+  },
+  {
+    "question": "A falta de vitamina D e de cálcio na infância pode enfraquecer e deformar os ossos em crescimento. Qual é o nome dessa doença?",
+    "options": {
+      "a": "Escorbuto",
+      "b": "Raquitismo",
+      "c": "Obesidade",
+      "d": "Hipertensão",
+      "e": "Gastrite"
+    },
+    "correct": "b",
+    "id": "cien5_08"
+  },
+  {
+    "question": "Antigamente, marinheiros que passavam meses no mar sem comer frutas cítricas e verduras frescas desenvolviam sangramento nas gengivas e fraqueza por falta de vitamina C. Que doença é essa?",
+    "options": {
+      "a": "Escorbuto",
+      "b": "Anemia",
+      "c": "Diabetes",
+      "d": "Obesidade",
+      "e": "Hipertensão"
+    },
+    "correct": "a",
+    "id": "cien5_09"
+  },
+  {
+    "question": "O consumo frequente de frituras, carnes muito gordurosas e biscoitos recheados pode aumentar o colesterol ruim no sangue. Qual é o principal perigo desse excesso?",
+    "options": {
+      "a": "Entupimento dos vasos sanguíneos e problemas no coração",
+      "b": "Fortalecimento exagerado dos dentes",
+      "c": "Diminuição da sede durante o calor",
+      "d": "Melhora imediata da visão noturna",
+      "e": "Aumento rápido da estatura"
+    },
+    "correct": "a",
+    "id": "cien5_10"
+  },
+  {
+    "question": "A falta de vitamina A na alimentação prejudica principalmente qual sentido do corpo humano, podendo causar dificuldade para enxergar em ambientes pouco iluminados?",
+    "options": {
+      "a": "Audição",
+      "b": "Visão",
+      "c": "Olfato",
+      "d": "Tato",
+      "e": "Paladar"
+    },
+    "correct": "b",
+    "id": "cien5_11"
+  },
+  {
+    "question": "Lucas quase não come frutas, verduras, legumes nem cereais integrais, além de beber pouca água. Por causa dessa falta de fibras e líquidos, ele passou a sentir dor e dificuldade para evacuar. Qual problema ele está enfrentando?",
+    "options": {
+      "a": "Constipação intestinal (prisão de ventre)",
+      "b": "Hipertensão arterial",
+      "c": "Escorbuto",
+      "d": "Raquitismo",
+      "e": "Bócio"
+    },
+    "correct": "a",
+    "id": "cien5_12"
+  },
+  {
+    "question": "Por que a desnutrição infantil é considerada ainda mais grave durante a fase de crescimento?",
+    "options": {
+      "a": "Porque pode atrasar o desenvolvimento físico e prejudicar a aprendizagem",
+      "b": "Porque faz a criança crescer rápido demais",
+      "c": "Porque aumenta a quantidade de gordura nos vasos sanguíneos",
+      "d": "Porque deixa os dentes resistentes demais",
+      "e": "Porque impede apenas a transpiração"
+    },
+    "correct": "a",
+    "id": "cien5_13"
+  },
+  {
+    "question": "No Brasil, o sal de cozinha recebe adição de iodo por lei para evitar o bócio, um problema que causa aumento da glândula tireoide no pescoço. O bócio é provocado pela falta de:",
+    "options": {
+      "a": "Iodo na alimentação",
+      "b": "Açúcar nos sucos",
+      "c": "Gordura saturada nas frituras",
+      "d": "Corantes artificiais",
+      "e": "Proteína animal exclusivamente"
+    },
+    "correct": "a",
+    "id": "cien5_14"
+  },
+  {
+    "question": "Mariana troca o almoço e o jantar por salgadinhos, refrigerantes e bolachas recheadas. Mesmo estando acima do peso, o exame de sangue mostrou falta de vitaminas e minerais. Isso mostra que:",
+    "options": {
+      "a": "Uma pessoa pode ter excesso de calorias e, ao mesmo tempo, falta de nutrientes",
+      "b": "Quem está acima do peso nunca tem falta de vitaminas",
+      "c": "Salgadinhos e refrigerantes substituem perfeitamente o arroz e o feijão",
+      "d": "Vitaminas só existem em alimentos industrializados",
+      "e": "A falta de nutrientes só ocorre em pessoas muito magras"
+    },
+    "correct": "a",
+    "id": "cien5_15"
+  },
+  {
+    "question": "Qual hábito alimentar abaixo ajuda a prevenir tanto a obesidade quanto o diabetes tipo 2?",
+    "options": {
+      "a": "Reduzir o consumo de bebidas açucaradas e ultraprocessados, priorizando alimentos naturais",
+      "b": "Ficar o dia inteiro sem comer e jantar grandes quantidades de doces",
+      "c": "Substituir toda a água do dia por refrigerante comum",
+      "d": "Comer frituras em todas as refeições para ter energia",
+      "e": "Eliminar completamente frutas e legumes do cardápio"
+    },
+    "correct": "a",
+    "id": "cien5_16"
+  },
+  {
+    "question": "A falta de proteínas na alimentação por longos períodos afeta diretamente o organismo porque:",
+    "options": {
+      "a": "Dificulta a construção e a reparação dos músculos, da pele e das células de defesa",
+      "b": "Causa acúmulo imediato de açúcar no sangue",
+      "c": "Aumenta a pressão arterial em poucas horas",
+      "d": "Provoca excesso de cálcio nos ossos",
+      "e": "Faz o corpo produzir gordura saudável em dobro"
+    },
+    "correct": "a",
+    "id": "cien5_17"
+  },
+  {
+    "question": "Quando uma criança não ingere água suficiente ao longo do dia, especialmente em dias quentes ou após brincar muito, ela corre o risco de sofrer:",
+    "options": {
+      "a": "Desidratação",
+      "b": "Obesidade",
+      "c": "Raquitismo",
+      "d": "Escorbuto",
+      "e": "Colesterol alto"
+    },
+    "correct": "a",
+    "id": "cien5_18"
+  },
+  {
+    "question": "Em uma campanha de saúde na escola, a nutricionista explicou que o excesso de gordura saturada e gordura trans faz mal ao coração. Qual lanche abaixo apresenta maior excesso dessas gorduras?",
+    "options": {
+      "a": "Banana com aveia",
+      "b": "Batata frita de fast-food com hambúrguer industrializado",
+      "c": "Salada de frutas frescas",
+      "d": "Pão integral com queijo branco e tomate",
+      "e": "Milho cozido sem excesso de sal"
+    },
+    "correct": "b",
+    "id": "cien5_19"
+  },
+  {
+    "question": "Pedro tem o hábito de pular o café da manhã todos os dias antes de ir para a escola. Durante as aulas, sente dor de cabeça, fraqueza e dificuldade de concentração. Qual é a causa mais provável desses sintomas?",
+    "options": {
+      "a": "Falta de energia (glicose) no organismo após muitas horas em jejum",
+      "b": "Excesso de vitaminas no cérebro",
+      "c": "Consumo exagerado de frutas logo ao acordar",
+      "d": "Excesso de cálcio nos músculos",
+      "e": "Hidratação excessiva durante o sono"
+    },
+    "correct": "a",
+    "id": "cien5_20"
+  },
+  {
+    "question": "Algumas pessoas acreditam que tomar grandes quantidades de suplementos vitamínicos sem orientação médica faz sempre bem. Por que isso pode ser perigoso?",
+    "options": {
+      "a": "Porque o excesso de certas vitaminas também pode intoxicar e prejudicar o organismo",
+      "b": "Porque vitaminas se transformam em sal no estômago",
+      "c": "Porque suplementos impedem o corpo de digerir proteínas",
+      "d": "Porque vitaminas só existem em remédios e nunca nos alimentos",
+      "e": "Porque o excesso de vitaminas causa raquitismo imediato"
+    },
+    "correct": "a",
+    "id": "cien5_21"
+  },
+  {
+    "question": "A osteoporose é um problema em que os ossos ficam porosos e quebram com facilidade. A falta de qual nutriente ao longo da vida contribui para esse problema?",
+    "options": {
+      "a": "Cálcio",
+      "b": "Açúcar refinado",
+      "c": "Gordura trans",
+      "d": "Sódio",
+      "e": "Corante alimentar"
+    },
+    "correct": "a",
+    "id": "cien5_22"
+  },
+  {
+    "question": "Qual relação existe entre o consumo exagerado de refrigerantes e o enfraquecimento dos ossos e dentes?",
+    "options": {
+      "a": "O excesso de açúcar e substâncias ácidas prejudica o esmalte dos dentes e substitui bebidas nutritivas como o leite",
+      "b": "O refrigerante tem cálcio em excesso que endurece demais os músculos",
+      "c": "O gás do refrigerante aumenta a absorção de ferro nos ossos",
+      "d": "O refrigerante causa desnutrição apenas por ter muita fibra",
+      "e": "Não existe nenhuma relação entre refrigerantes e saúde bucal"
+    },
+    "correct": "a",
+    "id": "cien5_23"
+  },
+  {
+    "question": "Um aluno observou que o colega de classe quase não come alimentos de origem animal e também não consome feijão, soja, lentilha ou grão-de-bico. Se mantiver essa dieta pobre, qual deficiência nutricional ele terá primeiro?",
+    "options": {
+      "a": "Deficiência de proteínas e ferro",
+      "b": "Excesso de gorduras boas",
+      "c": "Excesso de fibras insolúveis",
+      "d": "Hipertensão por excesso de água",
+      "e": "Excesso de vitamina D"
+    },
+    "correct": "a",
+    "id": "cien5_24"
+  },
+  {
+    "question": "Comer muito rápido, sem mastigar bem os alimentos e em grandes quantidades de uma só vez costuma provocar:",
+    "options": {
+      "a": "Má digestão, dor de estômago e sensação de estufamento",
+      "b": "Absorção mais rápida de vitaminas",
+      "c": "Prevenção automática contra cáries",
+      "d": "Diminuição da necessidade de beber água",
+      "e": "Fortalecimento imediato do coração"
+    },
+    "correct": "a",
+    "id": "cien5_25"
+  },
+  {
+    "question": "Qual destes problemas está diretamente ligado à falta de alimentação adequada e à pobreza extrema, deixando o corpo muito abaixo do peso e sem defesas contra infecções?",
+    "options": {
+      "a": "Desnutrição proteico-calórica",
+      "b": "Hipertensão por excesso de sal",
+      "c": "Colesterol alto por excesso de frituras",
+      "d": "Obesidade infantil",
+      "e": "Cárie por excesso de balas"
+    },
+    "correct": "a",
+    "id": "cien5_26"
+  },
+  {
+    "question": "Durante uma consulta, o médico recomendou que o pai de Sofia reduzisse o consumo de embutidos (presunto, salsicha, mortadela) e temperos prontos. Qual problema de saúde o médico quer prevenir?",
+    "options": {
+      "a": "Pressão alta e problemas nos rins causados pelo excesso de sódio e conservantes",
+      "b": "Escorbuto causado pela falta de vitamina C",
+      "c": "Anemia causada pela falta de açúcar",
+      "d": "Raquitismo causado pela falta de sol",
+      "e": "Desidratação causada pelo excesso de frutas"
+    },
+    "correct": "a",
+    "id": "cien5_27"
+  },
+  {
+    "question": "Por que dietas muito restritivas (comer quase nada para emagrecer rápido), feitas sem acompanhamento médico, são perigosas na infância e adolescência?",
+    "options": {
+      "a": "Porque privam o corpo de nutrientes essenciais para o crescimento, causam fraqueza e prejudicam os órgãos",
+      "b": "Porque aumentam a quantidade de músculos sem exercício",
+      "c": "Porque curam a anemia em poucos dias",
+      "d": "Porque fazem o corpo produzir suas próprias vitaminas",
+      "e": "Porque evitam qualquer tipo de cansaço"
+    },
+    "correct": "a",
+    "id": "cien5_28"
+  },
+  {
+    "question": "Quando a quantidade de energia ingerida nos alimentos é muito maior do que a energia gasta pelo corpo nas atividades diárias, o que o organismo faz com essa sobra?",
+    "options": {
+      "a": "Armazena principalmente em forma de gordura corporal",
+      "b": "Transforma tudo em água pura",
+      "c": "Elimina 100% pela respiração",
+      "d": "Converte em ossos mais longos",
+      "e": "Transforma em vitaminas do complexo B"
+    },
+    "correct": "a",
+    "id": "cien5_29"
+  },
+  {
+    "question": "Para evitar a anemia ferropriva, além de comer alimentos ricos em ferro (como feijão e carnes), é recomendável consumir frutas cítricas (como laranja ou acerola) na mesma refeição porque:",
+    "options": {
+      "a": "A vitamina C ajuda o organismo a absorver melhor o ferro",
+      "b": "O açúcar da fruta elimina todas as bactérias do estômago",
+      "c": "A laranja substitui completamente todas as proteínas",
+      "d": "As frutas cítricas reduzem o cálcio dos ossos",
+      "e": "O suco ácido impede a digestão das gorduras boas"
+    },
+    "correct": "a",
+    "id": "cien5_30"
+  },
+  {
+    "question": "Qual nutriente é a principal fonte de energia rápida para o corpo correr, brincar, estudar e respirar?",
+    "options": {
+      "a": "Carboidratos",
+      "b": "Sais minerais",
+      "c": "Vitaminas",
+      "d": "Água",
+      "e": "Fibras insolúveis"
+    },
+    "correct": "a",
+    "id": "cien5_31"
+  },
+  {
+    "question": "Arroz, pão, batata, mandioca, milho e macarrão são alimentos muito ricos em qual nutriente?",
+    "options": {
+      "a": "Carboidratos",
+      "b": "Gorduras trans",
+      "c": "Cálcio exclusivamente",
+      "d": "Vitamina D exclusivamente",
+      "e": "Sódio apenas"
+    },
+    "correct": "a",
+    "id": "cien5_32"
+  },
+  {
+    "question": "As proteínas são nutrientes fundamentais para formar músculos, pele, cabelos e células de defesa. Em qual grupo de alimentos encontramos grande quantidade de proteínas?",
+    "options": {
+      "a": "Ovos, carnes, peixes, leite, feijão e lentilha",
+      "b": "Açúcar refinado, balas e pirulitos",
+      "c": "Óleo de soja, margarina e banha",
+      "d": "Água mineral e sal de cozinha",
+      "e": "Refrigerantes e sucos artificiais em pó"
+    },
+    "correct": "a",
+    "id": "cien5_33"
+  },
+  {
+    "question": "Sobre as gorduras (lipídios), qual afirmação está correta?",
+    "options": {
+      "a": "Existem gorduras boas (como no azeite de oliva, abacate e castanhas) que protegem o corpo, e gorduras ruins (como as gorduras trans e o excesso de saturadas) que prejudicam o coração",
+      "b": "Todas as gorduras devem ser eliminadas totalmente, pois o corpo não precisa delas para nada",
+      "c": "As gorduras trans encontradas em biscoitos recheados e salgadinhos são as mais saudáveis",
+      "d": "Gorduras boas só existem em frituras de imersão",
+      "e": "As gorduras não fornecem nenhuma energia ao organismo"
+    },
+    "correct": "a",
+    "id": "cien5_34"
+  },
+  {
+    "question": "O leite, o queijo e o iogurte são muito importantes para manter ossos e dentes fortes porque são ricos em qual sal mineral?",
+    "options": {
+      "a": "Cálcio",
+      "b": "Ferro",
+      "c": "Iodo",
+      "d": "Sódio",
+      "e": "Potássio"
+    },
+    "correct": "a",
+    "id": "cien5_35"
+  },
+  {
+    "question": "Qual é a principal função das vitaminas e dos sais minerais no corpo humano?",
+    "options": {
+      "a": "Regular o funcionamento do organismo e fortalecer as defesas contra doenças",
+      "b": "Fornecer a maior parte das calorias diárias no lugar dos carboidratos",
+      "c": "Substituir completamente a necessidade de beber água",
+      "d": "Aumentar o colesterol ruim no sangue",
+      "e": "Formar apenas a camada de gordura sob a pele"
+    },
+    "correct": "a",
+    "id": "cien5_36"
+  },
+  {
+    "question": "Qual alimento abaixo é rico em gorduras boas (insaturadas), importantes para o cérebro e para o coração quando consumidas com moderação?",
+    "options": {
+      "a": "Abacate e castanha-do-pará",
+      "b": "Salsicha e mortadela",
+      "c": "Salgadinho de milho industrializado",
+      "d": "Bala de goma açucarada",
+      "e": "Refrigerante de cola"
+    },
+    "correct": "a",
+    "id": "cien5_37"
+  },
+  {
+    "question": "Além de transportar nutrientes pelo sangue e regular a temperatura do corpo através do suor, qual substância representa cerca de 60% a 70% do corpo humano?",
+    "options": {
+      "a": "Água",
+      "b": "Gordura trans",
+      "c": "Açúcar",
+      "d": "Amido",
+      "e": "Ferro"
+    },
+    "correct": "a",
+    "id": "cien5_38"
+  },
+  {
+    "question": "De acordo com a principal função que exercem no organismo, os alimentos são classificados em três grupos:",
+    "options": {
+      "a": "Energéticos, construtores e reguladores",
+      "b": "Doces, salgados e amargos",
+      "c": "Líquidos, gasosos e congelados",
+      "d": "Crus, assados e temperados",
+      "e": "Caros, baratos e importados"
+    },
+    "correct": "a",
+    "id": "cien5_39"
+  },
+  {
+    "question": "Os alimentos construtores são ricos em proteínas e atuam como os “tijolos” do corpo, ajudando no crescimento e na cicatrização. Qual conjunto contém apenas alimentos construtores?",
+    "options": {
+      "a": "Frango, ovo, peixe e feijão",
+      "b": "Batata, mandioca, arroz e mel",
+      "c": "Alface, tomate, laranja e cenoura",
+      "d": "Azeite, manteiga, açúcar e pão",
+      "e": "Banana, maçã, mamão e uva"
+    },
+    "correct": "a",
+    "id": "cien5_40"
+  },
+  {
+    "question": "Antes de uma partida de futebol na escola, Mateus comeu um prato de macarrão com um pouco de azeite. Esses alimentos pertencem principalmente ao grupo dos:",
+    "options": {
+      "a": "Alimentos energéticos",
+      "b": "Alimentos construtores",
+      "c": "Alimentos reguladores",
+      "d": "Sais minerais puros",
+      "e": "Alimentos sem nutrientes"
+    },
+    "correct": "a",
+    "id": "cien5_41"
+  },
+  {
+    "question": "Frutas, verduras e legumes pertencem principalmente ao grupo dos alimentos reguladores porque são ricos em:",
+    "options": {
+      "a": "Vitaminas, sais minerais e fibras",
+      "b": "Gordura trans e sódio",
+      "c": "Proteínas animais",
+      "d": "Açúcar refinado",
+      "e": "Corantes e conservantes"
+    },
+    "correct": "a",
+    "id": "cien5_42"
+  },
+  {
+    "question": "Uma criança sofreu um corte no joelho ao cair de bicicleta. Além dos cuidados médicos, quais alimentos ajudam mais na reconstrução da pele machucada?",
+    "options": {
+      "a": "Alimentos construtores, como carnes, ovos, leite e leguminosas",
+      "b": "Apenas balas e refrigerantes",
+      "c": "Apenas alimentos ricos em sódio",
+      "d": "Somente óleos e frituras",
+      "e": "Apenas açúcar e mel"
+    },
+    "correct": "a",
+    "id": "cien5_43"
+  },
+  {
+    "question": "Observe o prato de almoço de Júlia: arroz, feijão, filé de peixe grelhado e salada de alface com cenoura. Esse prato está completo porque reúne:",
+    "options": {
+      "a": "Alimentos energéticos (arroz), construtores (feijão e peixe) e reguladores (alface e cenoura)",
+      "b": "Apenas alimentos energéticos",
+      "c": "Apenas alimentos reguladores",
+      "d": "Apenas alimentos construtores",
+      "e": "Somente alimentos ultraprocessados"
+    },
+    "correct": "a",
+    "id": "cien5_44"
+  },
+  {
+    "question": "Os alimentos energéticos extras (ou energéticos construtores/lipídicos), como azeite, manteiga, castanhas e abacate, fornecem energia concentrada ao corpo porque são ricos em:",
+    "options": {
+      "a": "Lipídios (gorduras)",
+      "b": "Vitamina C apenas",
+      "c": "Água e fibras",
+      "d": "Cálcio e ferro",
+      "e": "Sais minerais apenas"
+    },
+    "correct": "a",
+    "id": "cien5_45"
+  },
+  {
+    "question": "De acordo com o Guia Alimentar para a População Brasileira, o que são alimentos in natura?",
+    "options": {
+      "a": "Alimentos obtidos diretamente de plantas ou de animais sem sofrer alterações após deixarem a natureza, como frutas, legumes, verduras e ovos",
+      "b": "Alimentos fabricados em indústrias com muitos corantes, aromatizantes e conservantes",
+      "c": "Alimentos que passaram por adição de muito sal ou açúcar para durar anos na prateleira",
+      "d": "Alimentos feitos apenas em laboratório químico",
+      "e": "Alimentos congelados prontos para ir ao micro-ondas"
+    },
+    "correct": "a",
+    "id": "cien5_46"
+  },
+  {
+    "question": "Arroz branco empacotado, feijão seco, leite pasteurizado e farinha de mandioca passaram apenas por limpeza, secagem, moagem ou embalagem, sem adição de sal, açúcar ou óleos. Eles são chamados de:",
+    "options": {
+      "a": "Alimentos minimamente processados",
+      "b": "Alimentos ultraprocessados",
+      "c": "Alimentos artificiais",
+      "d": "Doces industrializados",
+      "e": "Embutidos"
+    },
+    "correct": "a",
+    "id": "cien5_47"
+  },
+  {
+    "question": "Quando a indústria pega um alimento natural e adiciona sal, açúcar, óleo ou vinagre para aumentar sua durabilidade ou mudar seu sabor — como acontece com o milho em conserva, a compota de frutas e o queijo —, temos um alimento:",
+    "options": {
+      "a": "Processado",
+      "b": "In natura",
+      "c": "Sem nenhum ingrediente adicionado",
+      "d": "Colhido na hora sem alterações",
+      "e": "Composto apenas por água"
+    },
+    "correct": "a",
+    "id": "cien5_48"
+  },
+  {
+    "question": "Qual lista contém apenas exemplos de alimentos ultraprocessados?",
+    "options": {
+      "a": "Refrigerante, salgadinho de pacote, macarrão instantâneo e biscoito recheado",
+      "b": "Banana, tomate, ovo e alface",
+      "c": "Arroz, feijão, mandioca e peixe fresco",
+      "d": "Laranja, mamão, batata-doce e milho na espiga",
+      "e": "Água, leite fresco, maçã e cenoura"
+    },
+    "correct": "a",
+    "id": "cien5_49"
+  },
+  {
+    "question": "Ao ler o rótulo de um alimento no supermercado, qual é o principal sinal de que ele é ultraprocessado?",
+    "options": {
+      "a": "Uma lista muito longa de ingredientes com nomes pouco conhecidos, como corantes, emulsificantes, realçadores de sabor e conservantes",
+      "b": "Conter apenas um único ingrediente natural, como “100% aveia”",
+      "c": "Não ter nenhum tipo de embalagem",
+      "d": "Ser vendido apenas em feiras livres sem rótulo",
+      "e": "Ter prazo de validade de apenas dois dias fora da geladeira"
+    },
+    "correct": "a",
+    "id": "cien5_50"
+  },
+  {
+    "question": "Qual é a recomendação principal do Guia Alimentar para a População Brasileira sobre os diferentes tipos de processamento dos alimentos?",
+    "options": {
+      "a": "Fazer dos alimentos in natura ou minimamente processados a base da alimentação e evitar os ultraprocessados",
+      "b": "Comer ultraprocessados em todas as refeições e evitar frutas frescas",
+      "c": "Substituir toda comida caseira por macarrão instantâneo",
+      "d": "Consumir apenas alimentos em lata todos os dias",
+      "e": "Eliminar completamente os alimentos minimamente processados"
+    },
+    "correct": "a",
+    "id": "cien5_51"
+  },
+  {
+    "question": "Compare três produtos feitos a partir do milho: (1) espiga de milho verde cozida em casa; (2) milho em conserva na lata com água e sal; (3) salgadinho de milho sabor queijo com aromatizantes e corantes. Qual é a classificação correta deles, na ordem 1, 2 e 3?",
+    "options": {
+      "a": "In natura, processado e ultraprocessado",
+      "b": "Ultraprocessado, processado e in natura",
+      "c": "Processado, in natura e ultraprocessado",
+      "d": "Todos são alimentos in natura",
+      "e": "Todos são alimentos ultraprocessados"
+    },
+    "correct": "a",
+    "id": "cien5_52"
+  },
+  {
+    "question": "Por que os alimentos ultraprocessados costumam fazer mal à saúde quando consumidos com frequência?",
+    "options": {
+      "a": "Porque geralmente têm excesso de açúcar, sódio, gorduras ruins e aditivos químicos, além de poucas fibras e vitaminas naturais",
+      "b": "Porque possuem vitaminas naturais em excesso",
+      "c": "Porque são feitos apenas com frutas orgânicas frescas",
+      "d": "Porque não contêm nenhuma caloria",
+      "e": "Porque têm água demais em sua composição"
+    },
+    "correct": "a",
+    "id": "cien5_53"
+  },
+  {
+    "question": "O que significa ter uma alimentação equilibrada?",
+    "options": {
+      "a": "Comer de forma variada e nas quantidades adequadas alimentos que forneçam carboidratos, proteínas, gorduras boas, vitaminas, sais minerais, fibras e água",
+      "b": "Comer apenas um único alimento saudável todos os dias, como só alface ou só arroz",
+      "c": "Comer grandes quantidades de doces no almoço para ter bastante energia",
+      "d": "Ficar sem jantar todos os dias para economizar calorias",
+      "e": "Comer somente carnes e eliminar totalmente frutas e verduras"
+    },
+    "correct": "a",
+    "id": "cien5_54"
+  },
+  {
+    "question": "Por que os nutricionistas costumam dizer que um prato saudável deve ser “bem colorido”?",
+    "options": {
+      "a": "Porque alimentos naturais de cores diferentes oferecem vitaminas e sais minerais variados",
+      "b": "Porque devemos colocar corantes artificiais na comida",
+      "c": "Porque alimentos brancos, como arroz e leite, não têm nutrientes",
+      "d": "Porque a cor dos alimentos muda o sabor da água",
+      "e": "Porque apenas alimentos vermelhos possuem proteínas"
+    },
+    "correct": "a",
+    "id": "cien5_55"
+  },
+  {
+    "question": "Qual das opções abaixo representa o lanche escolar mais equilibrado para uma criança do 5º ano?",
+    "options": {
+      "a": "Sanduíche natural de pão integral com queijo e tomate, uma maçã e garrafinha de água",
+      "b": "Pacote grande de salgadinho frito, refrigerante e bala de caramelo",
+      "c": "Três pacotes de biscoito recheado e suco artificial em pó",
+      "d": "Apenas batata frita de pacote com ketchup",
+      "e": "Refrigerante gelado e chocolate ao leite apenas"
+    },
+    "correct": "a",
+    "id": "cien5_56"
+  },
+  {
+    "question": "Na pirâmide alimentar (ou no guia do prato saudável), quais alimentos devem ocupar a maior parte das nossas refeições diárias?",
+    "options": {
+      "a": "Alimentos naturais de origem vegetal, como cereais integrais, leguminosas, verduras, legumes e frutas",
+      "b": "Doces, frituras, refrigerantes e embutidos",
+      "c": "Sal de cozinha, açúcar refinado e margarina",
+      "d": "Apenas carnes vermelhas gordurosas",
+      "e": "Suplementos vitamínicos em cápsulas"
+    },
+    "correct": "a",
+    "id": "cien5_57"
+  },
+  {
+    "question": "Além de escolher bem os alimentos, qual comportamento durante as refeições contribui para uma alimentação equilibrada e boa digestão?",
+    "options": {
+      "a": "Comer com calma, mastigar bem os alimentos e evitar distrações como celular ou televisão",
+      "b": "Engolir a comida rápido para voltar logo ao videogame",
+      "c": "Comer em pé andando pela casa o tempo todo",
+      "d": "Beber dois litros de refrigerante junto com o almoço",
+      "e": "Pular todas as refeições da manhã e da tarde"
+    },
+    "correct": "a",
+    "id": "cien5_58"
+  },
+  {
+    "question": "Duas crianças têm a mesma idade: Rafael pratica natação e futebol todos os dias; Tiago passa a tarde sentado lendo e estudando. Em relação à alimentação equilibrada, o que podemos afirmar?",
+    "options": {
+      "a": "Ambos precisam dos mesmos tipos de nutrientes, mas Rafael gasta mais energia e precisa de um pouco mais de calorias",
+      "b": "Tiago não precisa comer carboidratos nem proteínas porque não pratica esportes",
+      "c": "Rafael deve comer apenas doces e frituras para ter energia",
+      "d": "Os dois devem comer exatamente a mesma quantidade de comida todos os dias",
+      "e": "Apenas Rafael precisa beber água durante o dia"
+    },
+    "correct": "a",
+    "id": "cien5_59"
+  },
+  {
+    "question": "Uma família quer tornar o jantar mais equilibrado sem perder a praticidade. Qual mudança é a mais adequada?",
+    "options": {
+      "a": "Trocar o hambúrguer congelado ultraprocessado e o refrigerante por omelete com legumes, arroz, feijão e suco natural sem excesso de açúcar",
+      "b": "Trocar o arroz e feijão por macarrão instantâneo com tempero pronto",
+      "c": "Substituir toda a salada por batata frita congelada",
+      "d": "Comer apenas bolacha água e sal com margarina todas as noites",
+      "e": "Tomar apenas refrigerante diet no lugar do jantar"
+    },
+    "correct": "a",
+    "id": "cien5_60"
+  }
+]

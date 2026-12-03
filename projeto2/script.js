@@ -9,6 +9,7 @@ const themes = [
   { name: 'Matemática', file: 'projeto2/matematica.json' },
   { name: 'Inglês', file: 'projeto2/ingles.json' },
   { name: 'Lingua Portuguesa - 4ª unidade', file: 'projeto2/lingua_portuguesa_4_unidade.json' },
+  { name: 'Ciências - 4ª unidade', file: 'projeto2/ciencias_4_unidade.json' },
   { name: 'Matemática - 4ª unidade', file: 'projeto2/matematica_4_unidade.json' }
 ];
 

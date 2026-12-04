@@ -1,0 +1,722 @@
+[
+  {
+    "question": "No século XIX e início do século XX, muitas famílias europeias e asiáticas vieram morar no Brasil em busca de terras, emprego e melhores condições de vida. Como são chamadas as pessoas que entram em um país estrangeiro para nele se fixar?",
+    "options": {
+      "a": "Emigrantes",
+      "b": "Imigrantes",
+      "c": "Nômades",
+      "d": "Turistas",
+      "e": "Exploradores"
+    },
+    "correct": "b",
+    "id": "hist5_01"
+  },
+  {
+    "question": "Qual era um dos principais objetivos do governo imperial brasileiro ao criar colônias de povoamento no Sul do país no século XIX?",
+    "options": {
+      "a": "Construir grandes fábricas de automóveis",
+      "b": "Ocupar e povoar áreas consideradas pouco habitadas e desenvolver a agricultura",
+      "c": "Substituir todas as línguas indígenas pelo japonês",
+      "d": "Transformar o litoral sul em uma base militar",
+      "e": "Acabar com qualquer tipo de cultivo de alimentos"
+    },
+    "correct": "b",
+    "id": "hist5_02"
+  },
+  {
+    "question": "Qual é uma diferença importante entre uma colônia de povoamento e uma grande fazenda monocultora voltada apenas para exportação?",
+    "options": {
+      "a": "Nas colônias de povoamento, costumavam predominar pequenas propriedades familiares e cultivo variado, muitas vezes para subsistência e comércio local",
+      "b": "Nas colônias de povoamento, ninguém podia plantar alimentos para o próprio consumo",
+      "c": "As grandes fazendas monocultoras nunca usavam mão de obra de trabalhadores",
+      "d": "Colônias de povoamento só existiam em ilhas sem agricultura",
+      "e": "Não havia nenhuma diferença de organização ou tamanho de terra"
+    },
+    "correct": "a",
+    "id": "hist5_03"
+  },
+  {
+    "question": "Quais grupos de imigrantes tiveram papel marcante na formação de colônias de povoamento em estados como Rio Grande do Sul e Santa Catarina no século XIX?",
+    "options": {
+      "a": "Alemães e italianos",
+      "b": "Apenas imigrantes vindos da Antártida",
+      "c": "Somente navegadores holandeses do século XV",
+      "d": "Apenas moradores de outras cidades brasileiras",
+      "e": "Somente visitantes de curta temporada"
+    },
+    "correct": "a",
+    "id": "hist5_04"
+  },
+  {
+    "question": "Muitos imigrantes que chegaram ao Brasil enfrentaram dificuldades logo no início. Qual problema era comum na instalação de várias colônias de povoamento?",
+    "options": {
+      "a": "Falta de estradas, terras ainda não preparadas para o cultivo e distância dos centros de comércio",
+      "b": "Excesso de ferrovias asfaltadas ligando cada lote agrícola",
+      "c": "Proibição de falar a própria língua dentro de casa",
+      "d": "Entrega de casas já mobiliadas e com energia elétrica em todas as regiões",
+      "e": "Ausência total de trabalho físico na lavoura"
+    },
+    "correct": "a",
+    "id": "hist5_05"
+  },
+  {
+    "question": "Quando um trabalhador sai de sua terra natal (por exemplo, da Itália ou do Japão) rumo a outro país, em relação ao país de origem ele é chamado de:",
+    "options": {
+      "a": "Emigrante",
+      "b": "Imigrante",
+      "c": "Cidadão nativo",
+      "d": "Governador",
+      "e": "Feirante"
+    },
+    "correct": "a",
+    "id": "hist5_06"
+  },
+  {
+    "question": "Por que a vinda de imigrantes para o Brasil aumentou bastante na segunda metade do século XIX?",
+    "options": {
+      "a": "Por causa de crises econômicas e falta de terras em partes da Europa, somadas ao interesse brasileiro em mão de obra e povoamento",
+      "b": "Porque o Brasil havia proibido o cultivo de café e de alimentos",
+      "c": "Porque todos os países europeus fecharam suas fronteiras para saída de pessoas",
+      "d": "Porque não havia mais navios atravessando o oceano Atlântico",
+      "e": "Porque os imigrantes vinham apenas para passar férias de uma semana"
+    },
+    "correct": "a",
+    "id": "hist5_07"
+  },
+  {
+    "question": "Ao se instalarem nas colônias de povoamento, os imigrantes trouxeram saberes e tradições que influenciaram a cultura local. Em quais aspectos isso costuma ser percebido hoje?",
+    "options": {
+      "a": "Na culinária, nas festas, na arquitetura, no vocabulário e nas técnicas agrícolas",
+      "b": "Apenas na previsão do tempo",
+      "c": "Somente no formato das moedas atuais",
+      "d": "Em nenhum aspecto, pois tudo foi apagado com o tempo",
+      "e": "Apenas nas regras dos jogos olímpicos"
+    },
+    "correct": "a",
+    "id": "hist5_08"
+  },
+  {
+    "question": "A partir de 1908, com a chegada do navio Kasato Maru ao porto de Santos, iniciou-se a imigração oficial de qual grupo para o Brasil?",
+    "options": {
+      "a": "Imigrantes japoneses",
+      "b": "Imigrantes vikings",
+      "c": "Imigrantes astecas",
+      "d": "Imigrantes gregos antigos",
+      "e": "Imigrantes esquimós"
+    },
+    "correct": "a",
+    "id": "hist5_09"
+  },
+  {
+    "question": "Em muitas colônias de povoamento, a família inteira participava do trabalho. Qual era uma consequência dessa organização familiar para a sobrevivência do grupo?",
+    "options": {
+      "a": "Permitía dividir tarefas como limpar o terreno, plantar, cuidar de animais e produzir alimentos para o sustento",
+      "b": "Impedia que as crianças aprendessem qualquer ofício",
+      "c": "Fazia com que ninguém precisasse trabalhar durante o ano inteiro",
+      "d": "Eliminava a necessidade de ferramentas e sementes",
+      "e": "Transformava todas as colônias em grandes capitais industriais em um mês"
+    },
+    "correct": "a",
+    "id": "hist5_10"
+  },
+  {
+    "question": "Quando estudamos a história das colônias de povoamento no Brasil, é importante lembrar que o território não estava vazio. Quem já vivia nessas regiões antes da chegada dos colonos e imigrantes?",
+    "options": {
+      "a": "Povos indígenas (e, em várias áreas, populações afro-brasileiras e caboclas)",
+      "b": "Apenas robôs e máquinas agrícolas",
+      "c": "Ninguém, pois o continente era desabitado até o século XIX",
+      "d": "Apenas imigrantes vindos de Marte",
+      "e": "Somente navegadores do século XXI"
+    },
+    "correct": "a",
+    "id": "hist5_11"
+  },
+  {
+    "question": "Qual relação existe entre a ocupação de terras por colônias de povoamento e os povos indígenas daquelas regiões?",
+    "options": {
+      "a": "Muitas vezes houve disputa por terras, perda de territórios tradicionais e conflitos, além de contatos e trocas",
+      "b": "Os povos indígenas sempre cederam todas as terras sem nenhum conflito ou perda",
+      "c": "As colônias de povoamento foram construídas apenas no fundo do oceano",
+      "d": "Os povos indígenas nunca viveram no Sul ou Sudeste do Brasil",
+      "e": "Não houve qualquer contato entre grupos humanos no território"
+    },
+    "correct": "a",
+    "id": "hist5_12"
+  },
+  {
+    "question": "Por que muitas colônias de povoamento foram instaladas em regiões de mata ou encostas de morros em vez de apenas nas melhores terras já ocupadas por grandes latifúndios?",
+    "options": {
+      "a": "Porque as terras mais férteis e próximas aos portos já estavam concentradas em grandes propriedades, restando áreas de mata ou mais afastadas para colonização",
+      "b": "Porque os governantes queriam dificultar ao máximo qualquer colheita",
+      "c": "Porque não existiam montanhas nem florestas nas áreas próximas ao mar",
+      "d": "Porque os imigrantes só podiam plantar em areia de praia",
+      "e": "Porque o solo das montanhas era sempre plano e pronto para arar"
+    },
+    "correct": "a",
+    "id": "hist5_13"
+  },
+  {
+    "question": "Em várias colônias, os moradores fundaram cooperativas, escolas comunitárias e igrejas ou associações. Qual foi a importância dessas iniciativas coletivas?",
+    "options": {
+      "a": "Ajudaram a organizar a produção, escoar colheitas, educar os filhos e manter laços de apoio mútuo",
+      "b": "Serviram apenas para isolar completamente cada casa sem nenhuma ajuda",
+      "c": "Proibiram o comércio de excedentes agrícolas",
+      "d": "Substituíram a necessidade de água e sementes",
+      "e": "Fizeram todas as colônias fecharem no primeiro ano"
+    },
+    "correct": "a",
+    "id": "hist5_14"
+  },
+  {
+    "question": "Se uma família saiu de Portugal para morar no Brasil, no Brasil os moradores locais a veem como:",
+    "options": {
+      "a": "Imigrante",
+      "b": "Emigrante",
+      "c": "Estrangeiro que nunca pisou no país",
+      "d": "Habitante exclusivo de outro planeta",
+      "e": "Visitante de museu"
+    },
+    "correct": "a",
+    "id": "hist5_15"
+  },
+  {
+    "question": "Por que o estudo da imigração ajuda a compreender a identidade cultural do Brasil atual?",
+    "options": {
+      "a": "Porque mostra como diferentes povos — indígenas, africanos, portugueses e outros imigrantes — contribuíram para formar os costumes, sobrenomes e modos de viver do país",
+      "b": "Porque prova que o Brasil tem apenas uma única origem cultural sem misturas",
+      "c": "Porque trata apenas de eventos ocorridos há 5 milhões de anos",
+      "d": "Porque elimina a importância dos povos indígenas e africanos na História",
+      "e": "Porque fala apenas de viagens espaciais"
+    },
+    "correct": "a",
+    "id": "hist5_16"
+  },
+  {
+    "question": "Em muitas colônias agrícolas, além de plantar milho, feijão, batata e hortaliças, os colonos criavam porcos e aves. Qual era a vantagem de produzir vários tipos de alimento?",
+    "options": {
+      "a": "Garantia alimento variado para a família e reduzia o risco de ficar sem comida se uma única lavoura falhasse",
+      "b": "Impedia que os animais comessem restos de colheita",
+      "c": "Fazia as plantas crescerem sem água nem sol",
+      "d": "Eliminava a necessidade de armazenar alimentos",
+      "e": "Transformava o quintal em uma fábrica de aço"
+    },
+    "correct": "a",
+    "id": "hist5_17"
+  },
+  {
+    "question": "Qual situação descreve melhor o processo de adaptação de um imigrante ao chegar a uma colônia de povoamento?",
+    "options": {
+      "a": "Aprender uma nova língua ou adaptar costumes, lidar com clima diferente e organizar o trabalho na nova terra",
+      "b": "Encontrar imediatamente tudo idêntico à sua cidade natal, inclusive o clima e o idioma",
+      "c": "Não precisar se comunicar com ninguém durante toda a vida",
+      "d": "Voltar no mesmo dia no mesmo navio sem desembarcar",
+      "e": "Receber um salário sem nunca trabalhar"
+    },
+    "correct": "a",
+    "id": "hist5_18"
+  },
+  {
+    "question": "Por que os registros de imigração, listas de passageiros de navios e cartas de famílias são importantes para os historiadores?",
+    "options": {
+      "a": "Porque ajudam a reconstruir rotas, datas de chegada, origens das famílias e dificuldades enfrentadas na época",
+      "b": "Porque servem apenas para calcular a altura das ondas do mar",
+      "c": "Porque mostram o futuro das cidades daqui a mil anos",
+      "d": "Porque substituem qualquer mapa geográfico",
+      "e": "Porque contêm apenas receitas de bolo"
+    },
+    "correct": "a",
+    "id": "hist5_19"
+  },
+  {
+    "question": "Qual afirmação resume corretamente o papel das colônias de povoamento na história do Brasil?",
+    "options": {
+      "a": "Foram núcleos de ocupação e produção agrícola que ajudaram a povoar regiões, formar cidades e diversificar a sociedade",
+      "b": "Foram centros urbanos dedicados exclusivamente ao comércio de ouro no século XVI",
+      "c": "Existiram apenas no século XXI para turismo espacial",
+      "d": "Proibiram qualquer atividade agrícola em todo o território brasileiro",
+      "e": "Foram criadas apenas para abrigar grandes indústrias de computadores"
+    },
+    "correct": "a",
+    "id": "hist5_20"
+  },
+  {
+    "question": "Na história do trabalho agrícola no Brasil, especialmente nas fazendas de café do século XIX, o que era o chamado sistema de parceria?",
+    "options": {
+      "a": "Um acordo em que o proprietário da terra fornecia moradia, terra ou lavoura e o parceiro trabalhava dividindo os ganhos ou a produção conforme regras combinadas",
+      "b": "Uma sociedade em que o trabalhador se tornava dono de toda a fazenda no primeiro dia sem pagar nada",
+      "c": "Um sistema em que ninguém dividia colheita nem custos e tudo era automático",
+      "d": "Um acordo exclusivo entre bancos para emprestar dinheiro a reis",
+      "e": "Uma regra que proibia o cultivo de café em qualquer fazenda"
+    },
+    "correct": "a",
+    "id": "hist5_21"
+  },
+  {
+    "question": "Por que muitos fazendeiros de café no século XIX passaram a experimentar o sistema de parceria com imigrantes?",
+    "options": {
+      "a": "Porque buscavam alternativas de mão de obra diante das pressões pelo fim do tráfico de pessoas escravizadas e da necessidade de cultivar grandes cafezais",
+      "b": "Porque queriam fechar todas as fazendas de café e plantar apenas grama",
+      "c": "Porque o café não precisava mais de colheita manual",
+      "d": "Porque o governo havia proibido qualquer tipo de trabalho na lavoura",
+      "e": "Porque os fazendeiros queriam doar todas as suas terras aos trabalhadores"
+    },
+    "correct": "a",
+    "id": "hist5_22"
+  },
+  {
+    "question": "Em muitos contratos de parceria nas fazendas de café, os imigrantes assumiam dívidas iniciais antes mesmo de colher o café. Quais gastos costumavam gerar essas dívidas?",
+    "options": {
+      "a": "Passagem de navio, transporte até a fazenda, ferramentas e mantimentos comprados no armazém da propriedade",
+      "b": "Compra de navios de guerra para o imperador",
+      "c": "Pagamento de impostos sobre fábricas de foguetes",
+      "d": "Aluguel de estações espaciais",
+      "e": "Multas por colher café maduro demais"
+    },
+    "correct": "a",
+    "id": "hist5_23"
+  },
+  {
+    "question": "Qual era um dos principais problemas enfrentados pelos trabalhadores no sistema de parceria quando a colheita de café era ruim ou os preços caíam?",
+    "options": {
+      "a": "A renda obtida não cobria as dívidas acumuladas, prendendo a família à fazenda por mais tempo",
+      "b": "O trabalhador recebia o dobro do combinado sem precisar vender a safra",
+      "c": "A dívida desaparecia sozinha toda semana sem acordo",
+      "d": "O fazendeiro pagava férias remuneradas em navios de luxo",
+      "e": "Não havia qualquer cobrança de juros ou despesas"
+    },
+    "correct": "a",
+    "id": "hist5_24"
+  },
+  {
+    "question": "Em várias fazendas sob regime de parceria, os preços dos produtos no armazém da propriedade eram definidos pelo próprio fazendeiro. Como isso podia afetar o parceiro?",
+    "options": {
+      "a": "Se os preços cobrados fossem altos e os juros pesados, ficava mais difícil quitar a dívida inicial",
+      "b": "Fazia o parceiro enriquecer rapidamente mesmo sem vender café",
+      "c": "Reduzia automaticamente o tempo de viagem de volta à Europa",
+      "d": "Eliminava qualquer necessidade de registrar contas",
+      "e": "Garantia que o parceiro comprasse terras vizinhas de graça"
+    },
+    "correct": "a",
+    "id": "hist5_25"
+  },
+  {
+    "question": "Qual foi um dos episódios históricos mais conhecidos ligados aos conflitos e às queixas dos imigrantes no sistema de parceria no século XIX?",
+    "options": {
+      "a": "A revolta de colonos na fazenda Ibicaba, em Limeira (SP), em meados do século XIX",
+      "b": "A assinatura da Lei Áurea em 13 de maio de 1888",
+      "c": "A proclamação da República em 1889",
+      "d": "A construção de Brasília na década de 1950",
+      "e": "A chegada de Pedro Álvares Cabral em 1500"
+    },
+    "correct": "a",
+    "id": "hist5_26"
+  },
+  {
+    "question": "Por que o sistema de parceria gerou tantos desentendimentos entre imigrantes e fazendeiros?",
+    "options": {
+      "a": "Por causa de contratos difíceis de entender, diferenças de idioma, divisão de lucros, juros e dívidas que pareciam nunca terminar",
+      "b": "Porque os imigrantes se recusavam a morar em casas",
+      "c": "Porque os fazendeiros pagavam em ouro puro toda manhã",
+      "d": "Porque não existia café nas fazendas do interior",
+      "e": "Porque o clima impedia qualquer plantação"
+    },
+    "correct": "a",
+    "id": "hist5_27"
+  },
+  {
+    "question": "Na parceria agrícola, quando a divisão era feita sobre parte da colheita ou do lucro após descontos, o que acontecia se houvesse geada, seca ou praga no cafezal?",
+    "options": {
+      "a": "A produção diminuía e o ganho do parceiro caía drasticamente, mesmo que ele tivesse trabalhado o ano todo",
+      "b": "A colheita aumentava automaticamente por causa da geada",
+      "c": "O parceiro recebia o mesmo valor máximo como se a safra fosse recorde",
+      "d": "A fazenda produzia café artificial no laboratório",
+      "e": "O contrato deixava de existir no mesmo instante"
+    },
+    "correct": "a",
+    "id": "hist5_28"
+  },
+  {
+    "question": "Com o tempo, muitos imigrantes e fazendeiros passaram a preferir outras formas de trabalho em vez da parceria tradicional, como o colonato ou o trabalho assalariado. Qual era uma diferença importante?",
+    "options": {
+      "a": "Buscavam-se regras mais claras de pagamento ou remuneração mais previsível, reduzindo a dependência de dívidas da parceria",
+      "b": "No trabalho assalariado, ninguém recebia qualquer dinheiro ou salário",
+      "c": "A parceria passou a ser obrigatória por lei até os dias atuais",
+      "d": "O colonato proibia o cultivo de café em São Paulo",
+      "e": "Não houve mudança nenhuma nas relações de trabalho ao longo dos anos"
+    },
+    "correct": "a",
+    "id": "hist5_29"
+  },
+  {
+    "question": "Quando um trabalhador chega a outro país já endividado pela viagem e pelos gastos iniciais, qual é o risco principal dessa situação?",
+    "options": {
+      "a": "Perder a liberdade de escolher outro emprego ou sair do local enquanto não paga o que lhe é cobrado",
+      "b": "Ganhar cidadania automática no primeiro minuto",
+      "c": "Receber isenção total de qualquer despesa para sempre",
+      "d": "Tornar-se governador da província na mesma semana",
+      "e": "Não precisar mais trabalhar na lavoura"
+    },
+    "correct": "a",
+    "id": "hist5_30"
+  },
+  {
+    "question": "Em um sistema de parceria, o termo “parceria” significa sempre que o dono da terra e o trabalhador têm exatamente o mesmo poder econômico?",
+    "options": {
+      "a": "Não; embora haja um acordo entre as partes, o dono da terra geralmente concentra o poder de decisão, a propriedade e as regras de venda",
+      "b": "Sim; ambos têm exatamente a mesma fortuna e as mesmas terras",
+      "c": "Sim; o trabalhador sempre define os preços do mercado mundial",
+      "d": "Não; o dono da terra nunca participa do acordo",
+      "e": "Sim; a palavra parceria significa que não existem regras"
+    },
+    "correct": "a",
+    "id": "hist5_31"
+  },
+  {
+    "question": "Por que muitos imigrantes enviavam cartas aos parentes que haviam ficado na Europa falando sobre o sistema de parceria?",
+    "options": {
+      "a": "Para contar como era a vida real, alertar sobre dificuldades e dívidas ou incentivar quem quisesse vir",
+      "b": "Para pedir que enviassem neve dentro de envelopes",
+      "c": "Porque não sabiam escrever em sua própria língua",
+      "d": "Apenas para registrar o preço do selo postal",
+      "e": "Porque os correios só aceitavam cartas sobre fazendas"
+    },
+    "correct": "a",
+    "id": "hist5_32"
+  },
+  {
+    "question": "Se um contrato de trabalho é redigido em um idioma que o trabalhador não domina bem, qual consequência pode surgir?",
+    "options": {
+      "a": "Dificuldade de compreender deveres, prazos, descontos e condições para encerrar o acordo",
+      "b": "Compreensão perfeita de todas as cláusulas sem precisar de tradução",
+      "c": "Anulação automática de todas as dívidas",
+      "d": "Aumento imediato do salário em dez vezes",
+      "e": "Nenhuma consequência na relação entre as partes"
+    },
+    "correct": "a",
+    "id": "hist5_33"
+  },
+  {
+    "question": "Além do café, parcerias ou acordos de divisão de produção também existiram em outras atividades rurais ao longo da história. O que caracteriza de modo geral uma parceria agrícola?",
+    "options": {
+      "a": "A cooperação entre quem dispõe da terra/meios e quem realiza o trabalho agrícola, partilhando resultados segundo um combinado",
+      "b": "A ausência total de terra e de trabalho",
+      "c": "A venda de máquinas industriais em lojas de shopping",
+      "d": "A proibição de plantar alimentos",
+      "e": "O trabalho realizado exclusivamente em navios"
+    },
+    "correct": "a",
+    "id": "hist5_34"
+  },
+  {
+    "question": "Por que historiadores analisam com cuidado os contratos de parceria do século XIX?",
+    "options": {
+      "a": "Para entender como funcionavam as relações de trabalho, as obrigações de cada lado e os motivos das tensões sociais nas fazendas",
+      "b": "Porque eram documentos escritos em código secreto sem valor histórico",
+      "c": "Porque mostram apenas receitas culinárias da época",
+      "d": "Porque foram criados apenas no século XXI",
+      "e": "Porque não mencionavam trabalhadores nem fazendeiros"
+    },
+    "correct": "a",
+    "id": "hist5_35"
+  },
+  {
+    "question": "Quando a família do parceiro também ajudava a cuidar dos pés de café e a colher os grãos, o que isso representava na prática?",
+    "options": {
+      "a": "Mais braços para dar conta do trabalho pesado da lavoura, mas também mais pessoas vinculadas ao mesmo acordo familiar",
+      "b": "Menos trabalho para todos os adultos da fazenda",
+      "c": "Fim de qualquer necessidade de colher o café",
+      "d": "Pagamento em dobro por cada criança que não trabalhava",
+      "e": "Transferência imediata da fazenda para os filhos"
+    },
+    "correct": "a",
+    "id": "hist5_36"
+  },
+  {
+    "question": "Qual fator ajudou a tornar o sistema de parceria menos atrativo para muitos imigrantes ao longo do tempo?",
+    "options": {
+      "a": "A possibilidade de acumular dívidas difíceis de pagar e a falta de estabilidade financeira quando a safra ia mal",
+      "b": "A garantia de ganhar dinheiro sem nunca precisar cuidar da lavoura",
+      "c": "A entrega de um palácio no centro da cidade após uma semana",
+      "d": "A proibição de trabalhar em qualquer outra fazenda mesmo após quitar tudo",
+      "e": "A existência de salários altos fixos garantidos por lei na época"
+    },
+    "correct": "a",
+    "id": "hist5_37"
+  },
+  {
+    "question": "Em uma parceria, se o acordo prevê que o parceiro arca com certas despesas e divide o resultado final, quem corre mais risco em um ano de colheita fraca?",
+    "options": {
+      "a": "O trabalhador parceiro, pois sua renda depende do resultado da safra após os descontos previstos",
+      "b": "Ninguém, pois o clima nunca afeta a agricultura",
+      "c": "Apenas quem mora fora do planeta Terra",
+      "d": "O parceiro sempre ganha mais em anos de prejuízo",
+      "e": "Apenas os animais domésticos da região"
+    },
+    "correct": "a",
+    "id": "hist5_38"
+  },
+  {
+    "question": "A transição da parceria para outras formas de remuneração nas lavouras mostra que:",
+    "options": {
+      "a": "As formas de trabalho mudam ao longo da história conforme interesses econômicos, lutas e adaptações de trabalhadores e proprietários",
+      "b": "O trabalho na agricultura nunca se transformou ao longo dos séculos",
+      "c": "A parceria resolveu todos os problemas e nunca foi substituída",
+      "d": "Apenas as máquinas trabalharam nas fazendas do século XIX",
+      "e": "Os trabalhadores nunca reivindicaram melhores condições"
+    },
+    "correct": "a",
+    "id": "hist5_39"
+  },
+  {
+    "question": "Qual atitude ajuda a diferenciar uma parceria justa de uma relação desigual disfarçada de parceria?",
+    "options": {
+      "a": "Regras transparentes, compreensão clara por ambos os lados, divisão equilibrada dos resultados e liberdade real de decisão",
+      "b": "Dívidas escondidas e regras impostas sem que o trabalhador entenda",
+      "c": "Cobrança arbitrária que impede o trabalhador de sair",
+      "d": "Falta de qualquer registro sobre o que foi combinado",
+      "e": "Obrigatoriedade de aceitar qualquer valor sem questionar"
+    },
+    "correct": "a",
+    "id": "hist5_40"
+  },
+  {
+    "question": "Ao longo da história da imigração e do povoamento no Brasil, de que maneira o governo (imperial, estadual ou federal) costumava incentivar ou apoiar a vinda de imigrantes e colonos?",
+    "options": {
+      "a": "Por meio de políticas e auxílios como pagamento ou subsídio de passagens, distribuição de lotes de terra, hospedagem inicial ou incentivos à colonização",
+      "b": "Afundando os navios antes de chegarem ao porto",
+      "c": "Proibindo qualquer pessoa de entrar no território brasileiro",
+      "d": "Cobrança de impostos para impedir o cultivo de alimentos",
+      "e": "Fechando todos os portos do litoral permanentemente"
+    },
+    "correct": "a",
+    "id": "hist5_41"
+  },
+  {
+    "question": "Em alguns períodos, o governo mantinha locais de recepção e abrigo temporário para imigrantes recém-chegados antes de seguirem para as colônias ou lavouras. Qual era a função desses espaços?",
+    "options": {
+      "a": "Oferecer acolhimento, registro e encaminhamento inicial aos recém-chegados",
+      "b": "Servir como fábrica de foguetes espaciais",
+      "c": "Impedir que qualquer família descansasse após a viagem de navio",
+      "d": "Funcionar apenas como pista de corrida de automóveis",
+      "e": "Substituir todas as escolas do país"
+    },
+    "correct": "a",
+    "id": "hist5_42"
+  },
+  {
+    "question": "Por que os governos provinciais e estaduais investiam recursos públicos na imigração e na colonização em determinados momentos?",
+    "options": {
+      "a": "Porque viam na ocupação do território e no aumento da mão de obra um meio de ampliar a produção agrícola e o desenvolvimento econômico",
+      "b": "Porque queriam esvaziar todas as cidades e deixar o campo sem moradores",
+      "c": "Porque não havia interesse em produzir alimentos nem café",
+      "d": "Porque o dinheiro público não podia ser usado em projetos de colonização",
+      "e": "Porque queriam proibir o comércio entre regiões"
+    },
+    "correct": "a",
+    "id": "hist5_43"
+  },
+  {
+    "question": "Mesmo quando o governo prometia ajuda para colonos ou imigrantes, qual era um limite ou problema frequente na prática?",
+    "options": {
+      "a": "Atrasos na entrega de terras, falta de estradas adequadas, ferramentas insuficientes ou assistência menor do que o prometido",
+      "b": "Entrega de grandes palácios de ouro para cada família no primeiro dia",
+      "c": "Ausência total de qualquer dificuldade climática ou de transporte",
+      "d": "O governo pagava um funcionário particular para cada colono dormir",
+      "e": "A ajuda do governo era sempre perfeita e sem falhas em todos os lugares"
+    },
+    "correct": "a",
+    "id": "hist5_44"
+  },
+  {
+    "question": "Em vários projetos de colonização, o governo concedia lotes de terra aos colonos. O que normalmente ainda era necessário para que aquela terra virasse um sustento estável?",
+    "options": {
+      "a": "Limpar o terreno, plantar, construir moradia, ter acesso a estradas para vender a produção e enfrentar o clima",
+      "b": "Apenas olhar para a terra de longe uma vez por ano",
+      "c": "Esperar que as colheitas nascessem prontas e embaladas",
+      "d": "Não precisar de água nem de sementes",
+      "e": "Deixar a terra abandonada sem qualquer cuidado"
+    },
+    "correct": "a",
+    "id": "hist5_45"
+  },
+  {
+    "question": "Quando o governo subsidia passagens de navio ou cria programas de incentivo à imigração, quem também se beneficiava economicamente com a chegada de trabalhadores?",
+    "options": {
+      "a": "Proprietários de terras, empresas de transporte/imigração e o comércio ligado à produção agrícola",
+      "b": "Apenas os peixes do oceano Atlântico",
+      "c": "Ninguém, pois ninguém trabalhava nem comprava nada",
+      "d": "Apenas fabricantes de naves espaciais",
+      "e": "Somente pessoas que moravam em outros continentes sem relação com o país"
+    },
+    "correct": "a",
+    "id": "hist5_46"
+  },
+  {
+    "question": "Qual é a diferença entre a ajuda oferecida diretamente pelo governo (como concessão de lote ou subsídio oficial) e um acordo particular de parceria com um fazendeiro?",
+    "options": {
+      "a": "A ajuda governamental vem de políticas ou auxílios do Estado, enquanto a parceria é um acordo de trabalho/produção firmado diretamente com um proprietário particular",
+      "b": "São exatamente a mesma coisa e não envolvem atores diferentes",
+      "c": "A ajuda do governo só existe em contratos privados entre dois vizinhos",
+      "d": "A parceria é sempre uma lei escrita pelo Parlamento sem dono de terra",
+      "e": "Nenhuma das duas envolve terra ou trabalho"
+    },
+    "correct": "a",
+    "id": "hist5_47"
+  },
+  {
+    "question": "Em muitos casos, o governo incentivava a formação de núcleos coloniais em regiões de fronteira ou pouco povoadas. Qual era uma intenção estratégica disso?",
+    "options": {
+      "a": "Garantir presença humana, organizar a ocupação do território e fortalecer a economia local",
+      "b": "Transformar regiões férteis em desertos sem moradores",
+      "c": "Impedir que estradas fossem abertas no futuro",
+      "d": "Reduzir a produção de alimentos do país",
+      "e": "Isolar o território de qualquer comunicação"
+    },
+    "correct": "a",
+    "id": "hist5_48"
+  },
+  {
+    "question": "Quando o governo oferece apoio inicial a famílias de colonos, por que o acompanhamento ao longo dos primeiros anos é tão importante quanto a chegada?",
+    "options": {
+      "a": "Porque o início é o período mais difícil, exigindo saúde, ferramentas, transporte para escoar a produção e orientação até a colheita se firmar",
+      "b": "Porque depois que a família chega, ela nunca mais precisa de estradas, saúde ou ferramentas",
+      "c": "Porque as plantas levam apenas cinco minutos para crescer e dar lucro",
+      "d": "Porque o governo não tem responsabilidade sobre estradas ou saúde",
+      "e": "Porque os colonos já chegam ricos e não precisam de estrutura"
+    },
+    "correct": "a",
+    "id": "hist5_49"
+  },
+  {
+    "question": "Na história do Brasil, a política de apoio à imigração e à colonização teve o mesmo objetivo e as mesmas regras durante todo o século XIX e todo o século XX?",
+    "options": {
+      "a": "Não; as leis, os incentivos e os interesses mudaram conforme o governo, a economia e as necessidades de cada época",
+      "b": "Sim; nunca houve nenhuma mudança de lei ou de política em nenhum momento",
+      "c": "Sim; todas as leis foram escritas em um único dia e nunca alteradas",
+      "d": "Não; no século XX o governo proibiu qualquer imigrante de trabalhar na agricultura",
+      "e": "Não; no século XIX não existiam governos nem leis"
+    },
+    "correct": "a",
+    "id": "hist5_50"
+  },
+  {
+    "question": "Em alguns momentos, imigrantes que chegavam com promessa de apoio governamental encontravam condições diferentes daquelas imaginadas. O que isso mostra sobre a história?",
+    "options": {
+      "a": "Que existe diferença entre o que é prometido ou planejado no papel e o que acontece na realidade do dia a dia",
+      "b": "Que tudo o que está escrito em documentos oficiais acontece sem nenhum problema",
+      "c": "Que os imigrantes nunca reclamavam de nada",
+      "d": "Que os documentos históricos não têm relação com a vida das pessoas",
+      "e": "Que todos os projetos deram exatamente o mesmo resultado"
+    },
+    "correct": "a",
+    "id": "hist5_51"
+  },
+  {
+    "question": "Quando o governo cria colônias oficiais e oferece condições para pequenos agricultores, que tipo de produção costuma ganhar força nesses espaços?",
+    "options": {
+      "a": "Policultura (vários tipos de cultivo, como milho, feijão, mandioca, frutas e hortaliças) e criação de pequeno porte",
+      "b": "Fabricação exclusiva de navios de cruzeiro",
+      "c": "Extração de petróleo em alto-mar",
+      "d": "Produção única de smartphones",
+      "e": "Cultivo apenas de gelo"
+    },
+    "correct": "a",
+    "id": "hist5_52"
+  },
+  {
+    "question": "Por que o governo também precisava cuidar da infraestrutura, como caminhos, pontes e portos, quando incentivava o povoamento e a produção?",
+    "options": {
+      "a": "Porque sem caminhos e meios de transporte fica difícil levar pessoas até as terras e escoar o que é produzido até os mercados",
+      "b": "Porque pontes e estradas servem apenas para enfeitar a paisagem",
+      "c": "Porque os produtos agrícolas voavam sozinhos até as cidades",
+      "d": "Porque o transporte não existia naquela época",
+      "e": "Porque os colonos moravam dentro de barcos o ano inteiro"
+    },
+    "correct": "a",
+    "id": "hist5_53"
+  },
+  {
+    "question": "Em alguns casos, o governo ajudava na vinda de imigrantes, mas o trabalhador acabava indo parar em uma grande fazenda particular. O que podia acontecer nessa situação?",
+    "options": {
+      "a": "O trabalhador podia ficar sujeito às regras e condições daquela fazenda, nem sempre tendo a terra própria que imaginava",
+      "b": "Ele ganhava automaticamente o título de dono de todas as fazendas da região",
+      "c": "Ele deixava de existir nos registros oficiais",
+      "d": "Ele passava a mandar no governo sem eleições",
+      "e": "Ele não precisava mais trabalhar nem plantar"
+    },
+    "correct": "a",
+    "id": "hist5_54"
+  },
+  {
+    "question": "Qual pergunta um estudante do 5º ano pode fazer para analisar criticamente a “ajuda do governo” na história da imigração?",
+    "options": {
+      "a": "Quem recebeu esse apoio, quais eram as condições exigidas e quais problemas continuaram existindo na prática?",
+      "b": "Qual era a cor favorita do navio em todos os dias da viagem?",
+      "c": "Quantos minutos dura um século inteiro?",
+      "d": "Qual é a fórmula da área de um quadrado?",
+      "e": "Como se conjuga um verbo no modo subjuntivo?"
+    },
+    "correct": "a",
+    "id": "hist5_55"
+  },
+  {
+    "question": "Quando um imigrante recebia ajuda para chegar ao Brasil, mas não tinha recursos para comprar ferramentas, sementes ou alimentos nos primeiros meses, o que podia ocorrer?",
+    "options": {
+      "a": "Passar por apertos financeiros e precisar pedir empréstimos ou trabalhar por baixos ganhos até conseguir se firmar",
+      "b": "Ficar rico instantaneamente sem precisar de nenhuma ferramenta",
+      "c": "Ter todas as colheitas prontas no dia seguinte à chegada",
+      "d": "Não precisar comer durante os primeiros meses",
+      "e": "Receber dinheiro infinito do céu"
+    },
+    "correct": "a",
+    "id": "hist5_56"
+  },
+  {
+    "question": "Por que entender a relação entre governo, fazendeiros e imigrantes ajuda a compreender as desigualdades e transformações do campo no Brasil?",
+    "options": {
+      "a": "Porque mostra como decisões sobre acesso à terra, trabalho e incentivos públicos moldaram quem tinha terra, quem trabalhava nela e como as cidades cresceram",
+      "b": "Porque prova que as decisões de governo nunca afetaram a vida de ninguém no campo",
+      "c": "Porque trata apenas de histórias de ficção científica",
+      "d": "Porque mostra que todas as pessoas tinham exatamente as mesmas terras e recursos",
+      "e": "Porque fala apenas de esportes aquáticos"
+    },
+    "correct": "a",
+    "id": "hist5_57"
+  },
+  {
+    "question": "Em muitos projetos de colonização, o colono recebia um lote de terra com a condição de cultivar e permanecer ali por determinado tempo. Qual era o objetivo dessa regra?",
+    "options": {
+      "a": "Garantir o povoamento efetivo da área e o cultivo da terra, evitando que a terra ficasse abandonada ou fosse apenas revendida sem produção",
+      "b": "Impedir que o colono construísse uma casa para morar",
+      "c": "Obrigar o colono a destruir toda a lavoura no primeiro mês",
+      "d": "Fazer a terra sumir após um ano",
+      "e": "Proibir a venda de qualquer produto agrícola"
+    },
+    "correct": "a",
+    "id": "hist5_58"
+  },
+  {
+    "question": "Ao comparar uma família que recebeu apoio para se instalar em um lote colonial com outra que entrou em um sistema de parceria endividado em uma fazenda, o que podemos perceber?",
+    "options": {
+      "a": "Que as condições iniciais de acesso à terra, às dívidas e ao apoio faziam grande diferença nas chances de autonomia da família",
+      "b": "Que ambas tinham exatamente as mesmas chances, dívidas e propriedades",
+      "c": "Que nenhuma das duas precisava trabalhar para viver",
+      "d": "Que apenas quem morava na cidade enfrentava dificuldades",
+      "e": "Que a parceria sempre garantia a compra imediata de um lote próprio"
+    },
+    "correct": "a",
+    "id": "hist5_59"
+  },
+  {
+    "question": "Qual resumo explica melhor a relação entre imigrantes, colônias de povoamento, sistemas de parcerias e ajuda do governo?",
+    "options": {
+      "a": "São temas ligados à ocupação do território, ao trabalho na lavoura e às políticas ou acordos que marcaram a história da imigração e da formação do Brasil",
+      "b": "São assuntos sem nenhuma relação com a história do trabalho ou do povoamento",
+      "c": "Referem-se apenas a eventos ocorridos antes do surgimento da escrita",
+      "d": "São regras exclusivas de jogos de tabuleiro modernos",
+      "e": "Tratam apenas da classificação de minerais e rochas"
+    },
+    "correct": "a",
+    "id": "hist5_60"
+  }
+]
